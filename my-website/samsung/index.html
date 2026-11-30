@@ -1,0 +1,1602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products-self.</title>
+    <link rel="stylesheet" href="samsung.css">
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+<div class="top-bar">
+    <p>Adaye x self.</p>
+</div>
+
+
+
+
+
+<header class="main-header">
+    <div class="header-search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="Saerch for a product or a brand">
+    </div>
+    <div class="logo">
+        <h1><i class="fa-solid fa-bars" id="menu-toggle"></i> self.</h1>
+    </div>
+
+
+    <div class="header-actions">
+        <a href="#" class="wholesale-link"><i class="fa-solid fa-box"></i> Wholesale</a> 
+        <span class="divider"></span>
+        <a href="/signin.html"><i class="fa-regular fa-user"></i></a>
+
+
+
+
+        
+        <a href="#" id="wishlist-icon-btn">
+            <i class="fa-regular fa-heart"></i>
+        <span id="wishlist-badge">0</span>
+        </a>
+
+        <a href="#" id="cart-icon-btn" class="cart-icon-wrapper" onclick="openCartDrawer()">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span id="cart-badge">0</span>
+        </a>
+    </div>
+</header>
+
+<div id="toast-notification" class="toast-notification">
+    <div class="toast-progress-bar" id="toast-progress"></div>
+    <div class="toast-content" id="toast-content">
+        <span id="toast-text">Item Saved</span>
+        <button id="toast-action-btn" class="toast-btn">Add To List +</button>
+    </div>
+</div>
+
+<div id="wishlist-overlay" class="wishlist-overlay" onclick="closeWishlistDrawer()"></div>
+<div id="wishlist-drawer" class="wishlist-drawer">
+    <div class="drawer-header">
+        <h3><i class="fa-solid fa-heart"></i> My Wishlist <span id="drawer-item-count"></span></h3>
+        <button class="close-drawer-btn" onclick="closeWishlistDrawer()">&times;</button>
+    </div>
+    <div class="drawer-body">
+        <div class="my-lists-box">
+            <h4>My Lists</h4>
+            <div class="empty-list-placeholder">Your lists are empty!</div>
+        </div>
+        <div class="other-items-section">
+            <h4 id="other-items-title">Other items in my Wishlist</h4>
+            <p class="sub-title">Add to lists & organise</p>
+            <div id="wishlist-drawer-items"></div>
+        </div>
+    </div>
+    <div class="drawer-footer">
+        <p class="footer-title">Your collections are to stay here forever!</p>
+        <p class="footer-sub">Login to seve your stuff for good and access them whenever, wherever!</p>
+        <button class="login-save-btn">Login to Save &rarr;</button>
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+<nav class="main-nav" id="mobile-menu">
+    <ul>
+        <li><a href="samsung.html">Shop All</a></li>
+        <li class="nav-item dropdown">
+        <a href="#">Skin Care</a>
+        <div class="mega-menu">
+            <div class="mega-container">
+                <div class="mega-col">
+                    <h4>By Product</h4>
+                    <ul>
+                        <li><a href="#" data-category="Cleansers">Cleansers</a></li>
+                        <li><a href="#" data-category="Toners">Toners</a></li>
+                        <li><a href="#">Serums</a></li>
+                        <li><a href="#">Exfoliating Acids</a></li>
+                        <li><a href="#">Moisturizers</a></li>
+                        <li><a href="#">Sunscreens</a></li>
+                        <li><a href="#">Lip Creams</a></li>
+                        <li><a href="#">Eye Creams</a></li>
+                        <li><a href="#">Facial Oils</a></li>
+                    </ul>
+                </div>
+                <div class="mega-col">
+                    <h4>By Concern</h4>
+                    <ul>
+                        <li><a href="#">Acne & Breakouts</a></li>
+                        <li><a href="#">Pigmentation & Dark Spots</a></li>
+                        <li><a href="#">Fine Lines & Wrinkles</a></li>
+                        <li><a href="#">Dryness & Dehydration</a></li>
+                        <li><a href="#">Sensitivity & Redness</a></li>
+                    </ul>
+                </div>
+                <div class="mega-col">
+                    <h4>By Skin Type</h4>
+                    <ul>
+                        <li><a href="#">Normal</a></li>
+                        <li><a href="#">Oily</a></li>
+                        <li><a href="#">Dry</a></li>
+                        <li><a href="#">Combination</a></li>
+                        <li><a href="#">Sensitive</a></li>
+                        <li><a href="#">Dehydrated</a></li>
+                    </ul>
+                </div>
+                <div class="mega-col mega-images">
+                    <div class="product-card1100">
+                        <a href="product.html?id=3">
+                        <img src="../samsung/img/img2.jfif" alt="مرطب بشره">
+                        <span class="badge">Best Seller</span>
+                        <p>مرمم البشره من د.الثيا</p>
+                        </a>
+                    </div>
+                    <div class="product-card1100">
+                        <a href="product.html?id=4">
+                        <img src="../samsung/img/img1.webp" alt="واقي شمس">
+                        <span class="badge">Best Seller</span>
+                        <p>واقي شمس الأعلى مبيعا</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="mobile-dropdown-content">
+            <div class="acc-group">
+                <div class="acc-header">
+                    <span>By Product</span>
+                    <span class="acc-arrow">&#10095;</span>
+                </div>
+                <div class="acc-body">
+                    <ul>
+                        <li><a href="#">Cleansers</a></li>
+                        <li><a href="#">Toners</a></li>
+                        <li><a href="#">Serums</a></li>
+                        <li><a href="#">Exfoliating Acids</a></li>
+                        <li><a href="#">Moisturizers</a></li>
+                        <li><a href="#">Sunscreens</a></li>
+                        <li><a href="#">Lip Creams</a></li>
+                        <li><a href="#">Eye Creams</a></li>
+                        <li><a href="#">Facial Oils</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="acc-group">
+                <div class="acc-header">
+                    <span>By Concern</span>
+                    <span class="acc-arrow">&#10095;</span>
+                </div>
+                <div class="acc-body">
+                    <ul>
+                        <li><a href="#">Acne & Breakouts</a></li>
+                        <li><a href="#">Pigmentation & Dark Spots</a></li>
+                        <li><a href="#">Fine Lines & Wrinkles</a></li>
+                        <li><a href="#">Dryness & Dehydration</a></li>
+                        <li><a href="#">Sensitivity & Redness</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="acc-group">
+                <div class="acc-header">
+                    <span>By Skin Type</span>
+                    <span class="acc-arrow">&#10095;</span>
+                </div>
+                <div class="acc-body">
+                    <ul>
+                        <li><a href="#">Normal</a></li>
+                        <li><a href="#">Oily</a></li>
+                        <li><a href="#">Dry</a></li>
+                        <li><a href="#">Combination</a></li>
+                        <li><a href="#">Sensitive</a></li>
+                        <li><a href="#">Dehydrated</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mobile-products-images">
+                <div class="img-card">
+                    <a href="product.html?id=3">
+                    <img src="../samsung/img/img2.jfif" alt="مرطب بشره">
+                    <span class="img-tag">Best Seller</span>
+                    <span class="img-desc">مرمم البشره من د.الثيا</span>.
+                    </a>
+                </div>
+                  <div class="img-card">
+                    <a href="product.html?id=3">
+                    <img src="../samsung/img/img1.webp" alt="مرطب بشره">
+                    <span class="img-tag">Best Seller</span>
+                    <span class="img-desc">واقي شمس الأعلى مبيعا</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        </li>
+
+
+
+
+
+
+
+
+        <li class="nav-item11 dropdown11">
+            <a href="#">Beauty</a>
+ <div class="mega-menu11">
+            <div class="mega-container11">
+                <div class="mega-col11">
+                    <h4>Body Care</h4>
+                    <ul>
+                        <li><a href="#" data-category="PERIODCARE">Period Care</a></li>
+                        <li><a href="#">Body Wash</a></li>
+                        <li><a href="#">Body Scrub</a></li>
+                        <li><a href="#">Body Moisturizers</a></li>
+                        <li><a href="#">Deodorant</a></li>
+                        <li><a href="#">Body Sunscreens</a></li>
+                        <li><a href="#">Men's Grooming</a></li>
+                        <li><a href="#">See all Body Care</a></li>
+                       
+                    </ul>
+                </div>
+                <div class="mega-col11">
+                    <h4>Hair Care</h4>
+                    <ul>
+                        <li><a href="#">Shampoos</a></li>
+                        <li><a href="#">Conditioners</a></li>
+                        <li><a href="#">Hair Oils</a></li>
+                        <li><a href="#">Curly Hair</a></li>
+                        <li><a href="#">Hair Masks</a></li>
+                        <li><a href="#">Dry Shampoos</a></li>
+                        <li><a href="#">Hair Styling</a></li>
+                        <li><a href="#">Hair Brushes</a></li>
+                        <li><a href="#">All Hair Care</a></li>
+                    </ul>
+                </div>
+                <div class="mega-col11">
+                    <h4>Makeup</h4>
+                    <ul>
+                        <li><a href="#">Face</a></li>
+                        <li><a href="#">Eyes</a></li>
+                        <li><a href="#">Lips</a></li>
+                        <li><a href="#">Cheeks</a></li>
+                        <li><a href="#">Brushes & Tools</a></li>
+                        <li><a href="#">See all Makeup</a></li>
+                    </ul>
+                </div>
+                 <div class="mega-col11">
+                    <h4>Nail Care</h4>
+                    <ul>
+                        <li><a href="#">Nail Polish</a></li>
+                        <li><a href="#">Nail Treatments</a></li>
+                        <li><a href="#">Hand Creams & Oils</a></li>
+                        <li><a href="#">All Nail Care</a></li>
+                    </ul>
+                </div>
+                <div class="mega-col11 mega-images11">
+                    <div class="product-card11">
+                        <img src="../samsung/img/img3.webp" alt="مرطب بشره">
+                        <span class="badge11">Tangle Teezer</span>
+                        <p>Curly Hair Brush</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+         <div class="mobile-dropdown-content11">
+            <div class="acc-group11">
+                <div class="acc-header11">
+                    <span>Body Care</span>
+                    <span class="acc-arrow11">&#10095;</span>
+                </div>
+                <div class="acc-body11">
+                    <ul>
+                         <li><a href="#">Period Care</a></li>
+                        <li><a href="#">Body Wash</a></li>
+                        <li><a href="#">Body Scrub</a></li>
+                        <li><a href="#">Body Moisturizers</a></li>
+                        <li><a href="#">Deodorant</a></li>
+                        <li><a href="#">Body Sunscreens</a></li>
+                        <li><a href="#">Men's Grooming</a></li>
+                        <li><a href="#">See all Body Care</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="acc-group11">
+                <div class="acc-header11">
+                    <span>Hair Care</span>
+                    <span class="acc-arrow11">&#10095;</span>
+                </div>
+                <div class="acc-body11">
+                    <ul>
+                         <li><a href="#">Shampoos</a></li>
+                        <li><a href="#">Conditioners</a></li>
+                        <li><a href="#">Hair Oils</a></li>
+                        <li><a href="#">Curly Hair</a></li>
+                        <li><a href="#">Hair Masks</a></li>
+                        <li><a href="#">Dry Shampoos</a></li>
+                        <li><a href="#">Hair Styling</a></li>
+                        <li><a href="#">Hair Brushes</a></li>
+                        <li><a href="#">All Hair Care</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="acc-group11">
+                <div class="acc-header11">
+                    <span>Makeup</span>
+                    <span class="acc-arrow11">&#10095;</span>
+                </div>
+                <div class="acc-body11">
+                    <ul>
+                        <li><a href="#">Face</a></li>
+                        <li><a href="#">Eyes</a></li>
+                        <li><a href="#">Lips</a></li>
+                        <li><a href="#">Cheeks</a></li>
+                        <li><a href="#">Brushes & Tools</a></li>
+                        <li><a href="#">See all Makeup</a></li>
+                    </ul>
+                </div>
+            </div>
+
+              <div class="acc-group11">
+                <div class="acc-header11">
+                    <span>Nail Care</span>
+                    <span class="acc-arrow11">&#10095;</span>
+                </div>
+                <div class="acc-body11">
+                    <ul>
+                        <li><a href="#">Nail Polish</a></li>
+                        <li><a href="#">Nail Treatments</a></li>
+                        <li><a href="#">Hand Creams & Oils</a></li>
+                        <li><a href="#">All Nail Care</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mobile-products-images11">
+                <div class="img-card11">
+                    <img src="../samsung/img/img3.webp" alt="مرطب بشره">
+                    <span class="img-tag11">Tangle Teezer</span>
+                    <span class="img-desc11">Curly Hair Brush</span>
+                </div>
+                
+            </div>
+        </div>
+        </li>
+        <li class="nav-item12 dropdown12">
+            <a href="#">Ingredients</a>
+                 <div class="mega-menu12">
+            <div class="mega-container12">
+                <div class="mega-col12">
+                    <h4>Skincare Ingredients</h4>
+                    <ul>
+                        <li><a href="#">Hyaluronic Acid</a></li>
+                        <li><a href="#">Retinol</a></li>
+                        <li><a href="#">Bakuchiol</a></li>
+                        <li><a href="#">Vitamin C</a></li>
+                        <li><a href="#">Niacinamids</a></li>
+                        <li><a href="#">Salicylic Acid</a></li>
+                        <li><a href="#">Peptides</a></li>
+                        <li><a href="#">AHA / BHA (Acids)</a></li>
+                        <li><a href="#">Ceramides</a></li>
+                        <li><a href="#">Centella Asiatica</a></li>
+                        <li><a href="#">See all Skincare Ingredients</a></li>
+                    </ul>
+                </div>
+                <div class="mega-col12 mega-images12">
+                    <div class="product-card12">
+                        <img src="../samsung/img/img4.webp" alt="مرطب بشره">
+                        <span class="badge12">ANUA Azelaic Acid 10 Hyaluron</span>
+                        <p>Redness Soothing Serum</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mobile-dropdown-content12">
+            <div class="acc-group12">
+                <div class="acc-header12">
+                    <span>Skincare Ingredients</span>
+                    <span class="acc-arrow12">&#10095;</span>
+                </div>
+                <div class="acc-body12">
+                    <ul>
+                        <li><a href="#">Hyaluronic Acid</a></li>
+                        <li><a href="#">Retinol</a></li>
+                        <li><a href="#">Bakuchiol</a></li>
+                        <li><a href="#">Vitamin C</a></li>
+                        <li><a href="#">Niacinamids</a></li>
+                        <li><a href="#">Salicylic Acid</a></li>
+                        <li><a href="#">Peptides</a></li>
+                        <li><a href="#">AHA / BHA (Acids)</a></li>
+                        <li><a href="#">Ceramides</a></li>
+                        <li><a href="#">Centella Asiatica</a></li>
+                        <li><a href="#">See all Skincare Ingredients</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mobile-products-images12">
+                <div class="img-card12">
+                    <img src="../samsung/img/img4.webp" alt="مرطب بشره">
+                    <span class="img-tag12">ANUA Azelaic Acid 10 Hyaluron</span>
+                    <span class="img-desc12">Redness Soothing Serum</span>
+                </div>
+                
+            </div>
+        </div>
+        </li>
+
+
+
+
+
+
+
+
+        <li class="nav-item13 dropdown13">
+            <a href="#">Mom&Baby</a>
+            <div class="mega-menu13">
+            <div class="mega-container13">
+                <div class="mega-col13">
+                    <h4>Pregnancy Care</h4>
+                    <ul>
+                        <li><a href="#">Pregnancy-Safe Skincare</a></li>
+                        <li><a href="#">Stretch Mark&Body Oil</a></li>
+                        
+                    </ul>
+                </div>
+                <div class="mega-col13">
+                    <h4>Bady Care</h4>
+                    <ul>
+                        <li><a href="#">Bady Bath & Wash</a></li>
+                        <li><a href="#">Bady Lotion & Hydration</a></li>
+                        <li><a href="#">Bady Sunscreens</a></li>
+                        <li><a href="#">Bady Oils</a></li>
+                        <li><a href="#">See All Bady Care</a></li>
+                    </ul>
+                </div>
+                
+                <div class="mega-col13 mega-images13">
+                    <div class="product-card13">
+                        <img src="../samsung/img/img6.jfif" alt="مرطب بشره">
+                        <span class="badge13">Best Seller</span>
+                        <p>PALMER'S Complete Pregnancy Stretch Mark Care Kit</p>
+                    </div>
+                    <div class="product-card13">
+                        <img src="../samsung/img/img5.jfif" alt="واقي شمس">
+                        <span class="badge13">Best Seller</span>
+                        <p>QV Bady Barrier Cream</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mobile-dropdown-content13">
+            <div class="acc-group13">
+                <div class="acc-header13">
+                    <span>Pregnancy Care</span>
+                    <span class="acc-arrow13">&#10095;</span>
+                </div>
+                <div class="acc-body13">
+                    <ul>
+                        <li><a href="#">Pregnancy-Safe Skincare</a></li>
+                        <li><a href="#">Stretch Mark&Body Oil</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="acc-group13">
+                <div class="acc-header13">
+                    <span>Bady Care</span>
+                    <span class="acc-arrow13">&#10095;</span>
+                </div>
+                <div class="acc-body13">
+                    <ul>
+                        <li><a href="#">Bady Bath & Wash</a></li>
+                        <li><a href="#">Bady Lotion & Hydration</a></li>
+                        <li><a href="#">Bady Sunscreens</a></li>
+                        <li><a href="#">Bady Oils</a></li>
+                        <li><a href="#">See All Bady Care</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mobile-products-images13">
+                <div class="img-card13">
+                    <img src="../samsung/img/img6.jfif" alt="مرطب بشره">
+                    <span class="img-tag13">Best Seller</span>
+                    <span class="img-desc13">PALMER'S Complete Pregnancy Stretch Mark Care Kit</span>
+                </div>
+                  <div class="img-card13">
+                    <img src="../samsung/img/img5.jfif" alt="مرطب بشره">
+                    <span class="img-tag13">Best Seller</span>
+                    <span class="img-desc13">QV Bady Barrier Cream</span>
+                </div>
+            </div>
+        </div>
+        </li>
+
+
+
+
+        <li class="nav-item14 dropdown14">
+            <a href="#">Health</a>
+            <div class="mega-menu14">
+            <div class="mega-container14">
+                <div class="mega-col14">
+                    <h4>General Health</h4>
+                    <ul>
+                        <li><a href="#">Electrolytes</a></li>
+                        <li><a href="#">Oral Care</a></li>
+                        <li><a href="#">Wellness Essentials</a></li>
+                    </ul>
+                </div>
+                <div class="mega-col14 mega-images14">
+                    <div class="product-card14">
+                        <img src="../samsung/img/img7.webp" alt="مرطب بشره">
+                        <span class="badge14">Best Seller</span>
+                        <p>Biorepair Antibacterial Mouth Wash 500ML</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+         <div class="mobile-dropdown-content14">
+            <div class="acc-group14">
+                <div class="acc-header14">
+                    <span>General Health</span>
+                    <span class="acc-arrow14">&#10095;</span>
+                </div>
+                <div class="acc-body14">
+                    <ul>
+                        <li><a href="#">Electrolytes</a></li>
+                        <li><a href="#">Oral Care</a></li>
+                        <li><a href="#">Wellness Essentials</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mobile-products-images14">
+                <div class="img-card14">
+                    <img src="../samsung/img/img7.webp" alt="مرطب بشره">
+                    <span class="img-tag14">Best Seller</span>
+                    <span class="img-desc14">Biorepair Antibacterial Mouth Wash 500ML</span>
+                </div>
+                
+            </div>
+        </div>
+        </li>
+
+
+        <li class="nav-item15 dropdown15">
+            <a href="#">Lifestyle</a>
+                <div class="mega-menu15">
+            <div class="mega-container15">
+                <div class="mega-col15">
+                    <h4>Home & self</h4>
+                    <ul>
+                        <li><a href="#">Perfumes</a></li>
+                        <li><a href="#">Beauty Bags</a></li>
+                        <li><a href="#">Home Fragrance</a></li>
+                        <li><a href="#">Home Decor</a></li>
+                        <li><a href="#">Home Care</a></li>
+                        <li><a href="#">Curated Picks</a></li>
+                    </ul>
+                </div>
+                <div class="mega-col15 mega-images15">
+                    <div class="product-card15">
+                        <img src="../samsung/img/img8.webp" alt="مرطب بشره">
+                        <p>self.Shells Vanity Case</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mobile-dropdown-content15">
+            <div class="acc-group15">
+                <div class="acc-header15">
+                    <span>Home & self</span>
+                    <span class="acc-arrow15">&#10095;</span>
+                </div>
+                <div class="acc-body15">
+                    <ul>
+                        <li><a href="#">Perfumes</a></li>
+                        <li><a href="#">Beauty Bags</a></li>
+                        <li><a href="#">Home Fragrance</a></li>
+                        <li><a href="#">Home Decor</a></li>
+                        <li><a href="#">Home Care</a></li>
+                        <li><a href="#">Curated Picks</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mobile-products-images15">
+                <div class="img-card15">
+                    <img src="../samsung/img/img8.webp" alt="مرطب بشره">
+                    <span class="img-desc15">self.Shells Vanity Case</span>
+                </div>
+            </div>
+        </div>
+        </li>
+
+
+        <li><a href="#">Brands</a></li>
+
+
+        <li class="nav-item16 dropdown16">
+            <a href="#">Gifts</a>
+           <div class="mega-menu16">
+            <div class="mega-container16">
+                <div class="mega-col16">
+                    <h4>Sets & Cards</h4>
+                    <ul>
+                        <li><a href="#">Gift sets</a></li>
+                        <li><a href="#">Gift Card</a></li>
+                    </ul>
+                </div>
+                <div class="mega-col16 mega-images16">
+                    <div class="product-card16">
+                        <img src="../samsung/img/img9.webp" alt="مرطب بشره">
+                        <p>Gift Packaging</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+         <div class="mobile-dropdown-content16">
+            <div class="acc-group16">
+                <div class="acc-header16">
+                    <span>Sets & Cards</span>
+                    <span class="acc-arrow16">&#10095;</span>
+                </div>
+                <div class="acc-body16">
+                    <ul>
+                        <li><a href="#">Gift sets</a></li>
+                        <li><a href="#">Gift Card</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mobile-products-images16">
+                <div class="img-card16">
+                    <img src="../samsung/img/img9.webp" alt="مرطب بشره">
+                    <span class="img-desc16">Gift Packaging</span>
+                </div>
+            </div>
+        </div>
+        </li>
+
+
+
+
+
+
+
+
+        <li class="nav-item17 dropdown17">
+            <a href="#">Offers</a>
+           <div class="mega-menu17">
+            <div class="mega-container17">
+                <div class="mega-col17">
+                    <h4>Bundles & Discounts</h4>
+                    <ul>
+                        <li><a href="#">Bundles</a></li>
+                        <li><a href="#">Discounts</a></li>
+                    </ul>
+                </div>
+                <div class="mega-col17 mega-images17">
+                    <div class="product-card17">
+                        <img src="../samsung/img/img10.webp" alt="مرطب بشره">
+                        <span class="badge17">Palmer's Cocoa Butter Heals &</span>
+                        <p>Softens Duo Bundle</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+         <div class="mobile-dropdown-content17">
+            <div class="acc-group17">
+                <div class="acc-header17">
+                    <span>Bundles & Discounts</span>
+                    <span class="acc-arrow17">&#10095;</span>
+                </div>
+                <div class="acc-body17">
+                    <ul>
+                        <li><a href="#">Bundles</a></li>
+                        <li><a href="#">Discounts</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mobile-products-images17">
+                <div class="img-card17">
+                    <img src="../samsung/img/img10.webp" alt="مرطب بشره">
+                    <span class="img-desc17">Palmer's Cocoa Butter Heals & Softens Duo Bundle</span>
+                </div>
+            </div>
+        </div>
+        </li>
+        <li><a href="#">wholesale</a></li>
+    </ul>
+</nav>
+<div class="info-banner">
+    <a href="#">Free In-Store Skincare Consultation | استشاره مجانيه في مقرنا</a>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="products-page-container">
+
+    <div class="mobile-filter-bar">
+        <h2 class="page-title">Products</h2>
+        <div class="filter-controls">
+            <button class="filter-toggle-btn" onclick="openFilterDrawer()">
+                <i class="fa-solid fa-sliders"></i>Filter and sort
+            </button>
+            <span class="product-count-text">814 of 1668 products</span>
+        </div>
+        <div class="active-filters-row" id="active-filters-container">
+            <div class="filter-pill">
+                Availability: In stock <button onclick="removeFilter('stock')">&times;</button>
+            </div>
+            <button id="remove-all-btn-mobile" class="remove-all-btn" onclick="removeAllFilters()">Remove all</button>
+        </div>
+    </div>
+    <header class="page-header">
+        <h1 class="main-title">Products</h1>
+        <div class="top-bar-controls">
+            <div class="sort-wrapper">
+                <label for="sort-by">sort-by</label>
+                <select id="sort-by" class="styled-select">
+                    <option value="featured">Featured</option>
+                    <option value="most">Most relevant</option>
+                    <option value="best">Best selling</option>
+                    <option value="a-z">Alphabetically, A-Z</option>
+                    <option value="z-a">Alphabetically, Z-A</option>
+                    <option value="price-low">Price, low to high</option>
+                    <option value="price-high">Price, high to low</option>
+                    <option value="data-old">Date, old to new</option>
+                    <option value="data-new">Date, new to old</option>
+                </select>
+            </div>
+            <span class="products-count">823 of 1668 products</span>
+        </div>
+    </header>
+    <div class="main-layout">
+        <aside class="filter-sidebar">
+            <div class="filter-header">
+                <span class="filter-title">Filter:</span>
+                <a href="javascript:void(0)" id="remove-all-btn" class="remove-all-btn">Remove all</a>
+                <a href="javascript:void(0)" id="back-to-home-btn" class="back-to-home-btn" style="display: none;" onclick="showHomePage()"></a>
+            </div>
+            <div class="active-filters">
+                <span class="filter-chip">
+                    Availability: In stock <button class="close-chip">X</button>
+                </span>
+                
+            </div>
+            <details class="filter-accordion">
+                <summary class="accordion-header">
+                    <span>Availability (1)</span>
+                    <span class="arrow-icon"></span>
+                </summary>
+                <div class="accordion-content">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="filter-in-stock" onchange="handleCheckboxChange('in')"/>
+                        <span>In stock (823)</span>
+                    </label>
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="filter-out-of-stock" onchange="handleCheckboxChange('out')">
+                        <span>Out of stock</span>
+                    </label>
+                </div>
+            </details>
+            <details class="filter-accordion">
+                <summary class="accordion-header">
+                    <span>Price</span>
+                    <span class="arrow-icon"></span>
+                </summary>
+                <div class="accordion-content">
+                    <p class="price-hint">The highest price is 166,750 IQD</p>
+                    <div class="price-inputs">
+                        <div class="input-group">
+                            <span class="currency">د.ع</span>
+                            <input type="number" placeholder="From" />
+                        </div>
+                        <div class="input-group">
+                            <span class="currency">د.ع</span>
+                            <input type="number" placeholder="To"/>
+                        </div>
+                    </div>
+                </div>
+            </details>
+        </aside>
+
+        <main class="products-grid00">
+            <div id="home-products-grid"></div>
+            <div id="home-pagination" class="pagination-contaner"></div>
+            <div id="products-grid"></div>
+            <div id="pagination" class="pagination-contaner"></div>
+        </main>
+    </div>
+</div>
+<div id="filter-overlay" class="filter-overlay" onclick="closeFilterDrawer()"></div>
+<div id="filter-drawer" class="filter-drawer">
+    <div id="filter-main-view" class="filter-main-view active">
+        <div class="filter-drawer-header">
+            <h3>Filter and sort</h3>
+            <span class="sub-count">814 of 1668 products</span>
+            <button class="close-filter-btn" onclick="closeFilterDrawer()">&times;</button>
+        </div>
+        <div class="filter-drawer-body">
+            <div class="filter-option-item" onclick="switchFilterView('availability')">
+                <span>Availability</span>
+                <i class="fa-solid fa-arrow-right"></i>
+            </div>
+            <div class="filter-option-item" onclick="switchFilterView('price')">
+                <span>Price</span>
+                <i class="fa-solid fa-arrow-right"></i>
+            </div>
+            <div class="sort-by-row">
+                <label for="sort-select">Sort by:</label>
+                <select id="sort-select" class="custom-select">
+                    <option value="featured">Featured</option>
+                    <option value="best-selling">Best selling</option>
+                    <option value="title-ascending" selected>Alphabetically, A-Z</option>
+                    <option value="title-descending">Alphabetically, Z-A</option>
+                    <option value="price-ascending">Price, low to high</option>
+                    <option value="price-descending">Price, high to low</option>
+                    <option value="created-ascending">Date, old to new</option>
+                    <option value="created-descending">Date, new to old</option>
+                </select>
+            </div>
+        </div>
+    </div>
+    <div id="filter-availability-view" class="filter-view">
+        <div class="filter-drawer-header">
+            <button class="back-filter-btn" onclick="switchFilterView('main')">
+                <i class="fa-solid fa-arrow-left"></i>Availability
+            </button>
+            <button class="close-filter-btn" onclick="closeFilterDrawer()">&times;</button>
+        </div>
+        <div class="filter-drawer-body">
+            <label class="filter-checkbox-item">
+                <input type="checkbox" id="in-stock-check" onclick="handleMobileFilterCheng('in', this)">
+                <span>In Stock (814)</span>
+            </label>
+            <label class="filter-checkbox-item">
+                <input type="checkbox" id="out-of-stock-check" onclick="handleMobileFilterCheng('out', this)">
+                <span>Out of stock (948)</span>
+            </label>
+        </div>
+    </div>
+    <div id="filter-price-view" class="filter-view">
+        <div class="filter-drawer-header">
+            <button class="back-filter-btn" onclick="switchFilterView('main')">
+                <i class="fa-solid fa-arrow-left"></i>Price
+            </button>
+            <button class="close-filter-btn" onclick="closeFilterDrawer()">&times;</button>
+        </div>
+        <div class="filter-drawer-body">
+            <div class="price-range-inputs">
+                <input type="number" placeholder="From IQD" id="price-from">
+                <input type="number" placeholder="To IQD" id="price-to">
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div id="options-modal" class="modal-overlay">
+    <div class="modal-content">
+        <button class="modal-close" onclick="closeOptionsModal()">&times;</button>
+        <div class="modal-header">
+            <h2 id="modal-product-title"></h2>
+            <p id="modal-product-price"></p>
+        </div>
+        <div class="modal-body">
+            <div class="modal-left">
+                <img id="modal-product-img" src="" alt="Product">
+                <a href="#" class="view-details-link">View full details &rarr;</a>
+            </div>
+            <div class="modal-right">
+                <div class="options-header-row">
+                    <span>VARIANT</span>
+                    <span>QUANTITY العدد</span>
+                    <span>PRICE السعر</span>
+                    <span>VARIANT TOTAL</span>
+                </div>
+                <div id="modal-options-list" class="options-list"></div>
+                <div class="modal-footer-content">
+                    <div class="cart-btn-wrapper">
+                    <button class="view-cart-btn">View cart</button>
+                    <div id="modal-spinner" class="spinner"></div>
+                    </div>
+                    <div class="modal-summary">
+                        <span class="total-items">0 Total items</span>
+                        <span class="subtotal-price">0 IQD Product subtotal</span>
+                        <small>Taxes, discounts and shipping calculated at checkout.</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<footer class="custom-site-footer">
+    <div class="footer-links-wrapper">
+        <a href="#" class="footer-link">Our Story</a>
+        <a href="#" class="footer-link">Terms & Conditions</a>
+        <a href="#" class="footer-link">Returns & Exchanges</a>
+        <a href="#" class="footer-link">Loyalty & Selfuencers</a>
+        <a href="#" class="footer-link">Shipping</a>
+        <a href="#" class="footer-link" >FAQ</a>
+    </div>
+    <div class="footer-bottom-bar">
+        <span>&copy; 2026, self. - بصمة الجمال للتجاره العامه</span>
+        <span class="dot-separator">.</span>
+        <a href="#">Refund policy</a>
+        <span class="dot-separator">.</span>
+        <a href="#">Privacy policy</a>
+        <span class="dot-separator">.</span>
+        <a href="#">Shipping policy</a>
+        <span class="dot-separator">.</span>
+        <a href="#">Contact information</a>
+    </div>
+</footer>
+
+
+
+
+
+
+
+
+<div class="cart-drawer-overlay" id="cartDrawerOverlay" onclick="closeCartDrawer()"></div>
+<div class="cart-drawer" id="cartDrawer">
+    <div class="cart-drawer-header">
+    <div class="cart-title-wrapper">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <span class="cart-count-badge" id="drawerCartCount">0</span>    
+    </div>
+    <span class="cart-close-btn" onclick="closeCartDrawer()">&times;</span>
+    </div>
+    <div class="shipping-banner">
+     توصيل مجاني للطلبات بقيمة 150 الف دينار🥳
+    </div>
+    <div class="cart-drawer-body" id="cartDrawerBody">
+        
+    </div>
+</div>
+<button id="back-to-home-btn" class="back-btn" onclick="handleAppBack()">
+    &larr; Back / رجوع
+</button>
+
+
+
+
+
+<button class="rewards-widget-btn" onclick="toggleRewardsDrawer()">
+    <i class="fa-solid fa-crown"></i>
+</button>
+<div class="rewards-overlay" id="rewardsOverlay" onclick="toggleRewardsDrawer()"></div>
+<div class="rewards-drawer" id="rewardsDrawer">
+    <div id="referralMainView">
+    <div class="rewards-header">
+        <h3>Welcome to our store</h3>
+        <button class="close-drawer-btn-nav" onclick="toggleRewardsDrawer()">&times;</button>
+    </div>
+    <div class="rewards-body">
+        <div class="membership-card">
+            <h4>Membership card</h4>
+            <p>Receive exclusive offers from our loyalty program</p>
+            <button class="join-btn" id="joinProgramBtn" onclick="handleJoinProgram(this)">Join Program</button>
+            <div class="sign-in-text">Alresdy a member? <a href="#" onclick="handleSignInClick(event)">Sign in</a></div>
+        </div>
+        <div class="rewards-section perks-section">
+            <div class="section-top">
+                <span class="section-title">Perks</span>
+                <a href="/signin.html" class="see-more">See more &rsaquo;</a>
+            </div>
+            <div class="perk-item">
+                <i class="fa-solid fa-star"></i>
+                <span>Points for discounts</span>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <div class="accordion-header-item" onclick="toggleAccordion(this)">
+           <div>
+           <div class="acc-title">Ways to redeem</div>
+           <div class="acc-subtitle">6 discounts</div>
+           </div>
+        <i class="fa-solid fa-chevron-down acc-arrow"></i>
+    </div>
+    <div class="accordion-content-item">
+        <div class="sub-item">
+            <i class="fa-solid fa-percent"></i>
+        <div>
+        <strong>10% DISCOUNT</strong>
+        <p>Discount 10% for 350 points</p>
+        </div>
+        </div>
+<div class="sub-item">
+    <i class="fa-solid fa-gift"></i>
+<div>
+<strong>Free Mixsoon Essence</strong>
+<p>60 points</p>
+</div>
+</div>
+<a href="/signin.html" class="inner-see-more">See more</a>
+</div>
+</div>
+<div class="accordion-item">
+    <div class="accordion-header-item" onclick="toggleAccordion(this)">
+        <div>
+            <div class="acc-title">Ways to earn</div>
+            <div class="acc-subtitle">5 programs</div>
+        </div>
+        <i class="fa-solid fa-chevron-down acc-arrow"></i>
+    </div>
+    <div class="accordion-content-item">
+        <div class="sub-item">
+            <i class="fa-solid fa-shopping-bag"></i>
+            <div>
+                <strong>Place Order</strong>
+                <p>Earn 1 point for every 2,000 IQD spent</p>
+            </div>
+        </div>
+        <div class="sub-item">
+            <i class="fa-solid fa-user"></i>
+            <div>
+                <strong>Sign up</strong>
+                <p>Earn 5 points</p>
+            </div>
+        </div>
+        <a href="/signin.html" class="inner-see-more">See more</a>
+    </div>
+</div>
+<div class="referral-card">
+    <h4>Refer your friends</h4>
+    <p>Refer a friend who makes a purchase and both of you will get rewards.</p>
+    <div class="referral-box">
+        <div class="ref-row">
+            <i class="fa-solid fa-gift"></i>
+            <div>
+                <strong>You get</strong>
+                <p>3,000 IQD off coupon</p>
+            </div>
+        </div>
+        <div class="ref-row">
+            <i class="fa-solid fa-gift"></i>
+            <div>
+                <strong>Your friend gets</strong>
+                <p>3,000 IQD off coupon</p>
+            </div>
+        </div>
+        <button class="get-link-btn" onclick="handleGetLinkBtn(this)">Get link</button>
+    </div>
+</div>
+</div>
+    </div>
+<div id="referralFormView" style="display: none; padding: 20px;">
+    <div style="display: flex; justify-content: space-between; align-items: center; padding-bottom: 15px;">
+        <button type="button" onclick="backToReferralMain()" style="background: none; border: none; cursor: pointer; font-size: 18px;">
+            <i class="fa-solid fa-arrow-left"></i>
+        </button>
+        <h4 style="margin: 0;">Refer your friends</h4>
+        <button type="button" onclick="toggleRewardsDrawer()" style="background: none; border: none; cursor:pointer; font-size: 18px;">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+    </div>
+    <div style="text-align: center; padding: 20px 10px;">
+        <div style="font-size: 40px; margin-bottom: 10px;">
+            <i class="fa-solid fa-heart"></i>
+        </div>
+        <h3 style="margin-bottom: 8px;">Refer & Get 3,000 IQD</h3>
+        <p style="font-size: 13px; color: #666; margin-bottom: 20px;">Invite your friends to gain more discounts. For each successful referral, you will get 3,000 IQD</p>
+        <input type="email" id="userReferralEmail" placeholder="Your email address" style="width: 100%; padding: 10px; border: 1px solid#ccc; border-radius: 6px; margin-bottom: 8px; box-sizing: border-box;"/>
+        <p id="emailErrorMsg" style="color: red; font-size: 12px; display: none; margin-bottom: 10px; text-align: right;"></p>
+        <button type="button" class="get-link-btn" onclick="submitReferralEmail()" style="width: 100%;">Get link</button>
+    </div>
+</div>
+<div id="referralSuccessView" style="display: none; padding: 20px;">
+    <div style="display: flex; justify-content: space-between; align-items: center; padding-bottom: 15px;">
+        <button type="button" onclick="backToReferralForm()" style="background: none; border: none; cursor: pointer; font-size: 18px;">
+            <i class="fa-solid fa-arrow-left"></i>
+        </button>
+        <h4 style="margin: 0;">Refer your friends</h4>
+        <button type="button" onclick="toggleRewardsDrawer()" style="background: none; border: none; cursor:pointer; font-size: 18px;">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+    </div>
+    <div style="text-align: center; padding: 10px;">
+        <div style="font-size: 40px; margin-bottom: 10px;">
+            <i class="fa-solid fa-heart"></i>
+        </div> 
+        <h3 style="margin-bottom: 8px;">Refer & Get 3,000 IQD</h3>
+                <p style="font-size: 12px; color: #666; margin-bottom: 15px;">Invite your friends to gain more discounts. For each successful referral, you will get 3,000 IQD</p>
+                <p style="font-size: 13px; font-weight: bold; color: #000; word-break: break-all; margin-bottom: 12px;">https://skincarebyself.com?referralCode=GsK2wxllgdO</p>
+                <button type="button" class="get-link-btn" onclick="copyReferralLink()" style="width: 100%; margin-bottom: 20px;">Copy invite link</button>
+        <div style="display: flex; justify-content: space-around; align-items: center; margin-bottom: 15px;">
+
+
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; width: 100%;">
+                <a href="https://www.facebook.com/checkpoint/1501092823525282/?next=https%3A%2F%2Fwww.facebook.com%2Fsharer%2Fsharer.php%3Fu%3Dhttps%253A%252F%252Fskincarebyself.com%253FreferralCode%253DGsK2wxllgdO%26display%3Dpopup%26text%3D12312312#" target="_blank" style="text-decoration: none; color: inherit; text-align: center; flex: 1;">
+                <i class="fa-brands fa-facebook" style="font-size: 18px; cursor: pointer; display: block;"></i>
+                <div style="font-size: 10px; margin-top: 4px; display: block;">Facebook</div>
+                </a>
+
+                <a href="https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fintent%2Ftweet%3F%26text%3D%2520https%253A%252F%252Fskincarebyself.com%253FreferralCode%253DGsK2wxllgdO&mode=login" target="_blank" style="text-decoration: none; color: inherit; text-align: center; flex: 1;">
+                <i class="fa-brands fa-x-twitter" style="font-size: 18px; cursor: pointer; display: block;"></i>
+                <div style="font-size: 10px; margin-top: 4px; display: block;">Twitter</div>
+                </a>
+
+                 <a href="https://api.whatsapp.com/send/?text=+https%3A%2F%2Fskincarebyself.com%3FreferralCode%3DGsK2wxllgdO&type=custom_url&app_absent=0" target="_blank" style="text-decoration: none; color: inherit; text-align: center; flex: 1;">
+                <i class="fa-brands fa-whatsapp" style="font-size: 18px; cursor: pointer; display: block;"></i>
+                <div style="font-size: 10px; margin-top: 4px; display: block;">Whatsapp</div>
+                 </a>
+            
+
+                <a href="https://www.threads.com/login?next=https%3A%2F%2Fwww.threads.com%2Fintent%2Fpost%3Ftext%3D%2Bhttps%253A%252F%252Fskincarebyself.com%253FreferralCode%253DGsK2wxllgdO%26__coig_login%3D1" target="_blank" style="text-decoration: none; color: inherit; text-align: center; flex: 1;">
+                <i class="fa-brands fa-threads" style="font-size: 18px; cursor: pointer; display: block;"></i>
+                <div style="font-size: 10px; margin-top: 4px; display: block;">Threads</div>
+                </a>
+
+            <a href="/samsung/samsung.html" target="_blank" style="text-decoration: none; color: inherit; text-align: center; flex: 1;">
+                <i class="fa-solid fa-envelope" style="font-size: 18px; cursor: pointer; display: block;"></i>
+                <div style="font-size: 10px; margin-top: 4px; display: block;">Email</div>
+            </a>
+
+            <a href="https://www.messenger.com/checkpoint/1501092823525282/" target="_blank" style="text-decoration: none; color: inherit; text-align: center; flex: 1;">
+                <i class="fa-brands fa-facebook-messenger" style="font-size: 18px; cursor: pointer; display: block;"></i>
+                <div style="font-size: 10px; margin-top: 4px; display: block;">Messenger</div>
+            </a>
+            </div>
+        </div>
+        <div style="font-size: 12px; color: #0e0000;">
+            <a href="/signin.html" style="color: #7e7d7d; text-decoration: underline;">Sign up</a> or <a href="/signin.html" style="color: #7e7d7d; text-decoration: underline;">Sing in</a> to see all referral
+        </div>
+    </div>
+</div>
+</div>
+<div id="page-loader-overlay">
+    <div class="loader-spinner"></div>
+</div>
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="samsung.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const homeItemsPerPage = [11, 12, 11, 12, 12, 16,14,16,15,15];
+            window.allHomeProducts = window.allHomeProducts || [];
+            window.filteredHomeProducts = window.filteredHomeProducts || [];
+            let homeCurrentPage = 1;
+            fetch('homeData.json')
+            .then(res => res.json())
+            .then(data => {
+                window.allHomeProducts = data;
+                window.filteredHomeProducts = [...data];
+                displayHomePage(1);
+            })
+           .catch(err => console.error("Error loading homeData.json:", err));
+           window.displayHomePage = function(page){
+            if(typeof pushAppHistory === 'function'){
+                pushAppHistory('home', page);
+            }
+            homeCurrentPage = page;
+            const homeContainer = document.getElementById('home-products-grid');
+            if(!homeContainer) return;
+            let startIndex = 0;
+            for(let i = 0; i < page - 1; i++){
+                startIndex += homeItemsPerPage[i] || 12;
+            }
+            const currentSize = homeItemsPerPage[page - 1] || 12;
+            const endIndex = startIndex + currentSize;
+            const paginatedItems = window.filteredHomeProducts.slice(startIndex, endIndex);
+            if(typeof renderProducts === 'function'){
+                renderProducts(paginatedItems, 'home-products-grid');
+            }
+            setupHomePagination(window.filteredHomeProducts.length);
+           }
+
+           function navigateHomePageWithOverlay(targetPage){
+    if(window.__HomepageTransitionBusy) return;
+    window.__HomepageTransitionBusy = true;
+    let overlayBtn = document.getElementById('page-transition-overlay');
+    if(!overlayBtn){
+        overlayBtn = document.createElement('div');
+        overlayBtn.id = 'page-transition-overlay';
+        overlayBtn.className = 'page-transition-overlay';
+        document.body.appendChild(overlayBtn);
+    }
+    overlayBtn.classList.add('is-active');
+    
+    setTimeout(() => {
+        if(typeof displayHomePage === 'function'){
+            displayHomePage(targetPage);
+        }
+        overlayBtn.classList.remove('is-active');
+        window.__HomepageTransitionBusy = false;
+        window.scrollTo({top: 0, behavior: 'auto'});
+    }, 1000);
+}
+window.navigateHomePageWithOverlay = navigateHomePageWithOverlay;
+           function setupHomePagination(totalItems){
+            const paginationContaner = document.getElementById('home-pagination');
+            if(!paginationContaner) return;
+
+            paginationContaner.innerHTML = ''; 
+            let accumulated = 0;
+            let pageCount = 0;
+            while (accumulated < totalItems){
+            const sizeForThisPage = homeItemsPerPage[pageCount] || 12;
+                accumulated += sizeForThisPage;
+                pageCount++;
+            }
+            if(pageCount <= 1) return;
+            const prevBtn = document.createElement('button');
+            prevBtn.className = 'page-nav-btn';
+            prevBtn.innerHTML = '&#10094;';
+            prevBtn.disabled = (homeCurrentPage === 1);
+            prevBtn.addEventListener('click', (e) => {
+                e.preventDefault();
+                if(homeCurrentPage > 1){
+                    navigateHomePageWithOverlay(homeCurrentPage - 1);
+                }
+            });
+            paginationContaner.appendChild(prevBtn);
+            let startIndex = Math.max(1, homeCurrentPage - 1);
+            let endIndex = startIndex + 3;
+            if(endIndex > pageCount){
+                endIndex = pageCount;
+                startIndex = Math.max(1, endIndex - 3);
+            }
+            if(endIndex === pageCount && startIndex > 1){
+                const dotsStart = document.createElement('span');
+                dotsStart.className = 'pagination-dots';
+                dotsStart.innerText = '...';
+                paginationContaner.appendChild(dotsStart);
+            }
+            for(let i = startIndex; i <= endIndex; i++){
+                const btn = document.createElement('button');
+                btn.className = `page-btn ${i === homeCurrentPage ? 'active' : ''}`;
+                btn.innerText = i;
+                btn.addEventListener('click', (e) => {
+                    e.preventDefault();
+                if(i !== homeCurrentPage){
+                    navigateHomePageWithOverlay(i);
+                }
+                });
+                paginationContaner.appendChild(btn);
+            }
+            if(endIndex < pageCount){
+                const dotsEnd = document.createElement('span');
+                dotsEnd.className = 'pagination-dots';
+                dotsEnd.innerText = '...';
+                paginationContaner.appendChild(dotsEnd);
+            }
+            const nextBtn = document.createElement('button');
+            nextBtn.className = 'page-nav-btn';
+            nextBtn.innerHTML = '&#10095;';
+            nextBtn.disabled = (homeCurrentPage === pageCount);
+            nextBtn.addEventListener('click', (e) => {
+                e.preventDefault();
+                 if(homeCurrentPage < pageCount){
+                    navigateHomePageWithOverlay(homeCurrentPage + 1);
+                }
+            });
+            paginationContaner.appendChild(nextBtn);
+        }
+       const removeAllBtn = document.getElementById('.reomve-all-btn');
+       if(removeAllBtn){
+        removeAllBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            const homeContainer = document.getElementById('home-products-grid');
+            if(homeContainer){
+              homeContainer.innerHTML = '';
+            }
+            homeCurrentPage = 1;
+            displayHomePage(1);
+        });
+       }
+        });
+        
+        
+
+
+
+        
+document.addEventListener('DOMContentLoaded', () => {
+    const menuLinks = document.querySelectorAll('.mega-col ul a, .acc-body a');
+    if(menuLinks.length === 0) return;
+    function filterCatalog(query){
+         fetch('data.json')
+        .then(res => res.json())
+        .then(products => {
+            const filtered = products.filter(product => {
+            const productCategory = (product.category || '').toLowerCase();
+            const productTitle = (product.title || '').toLowerCase();
+            const homeProduct = document.getElementById('home-products-grid')
+            if(homeProduct){
+                homeProduct.innerHTML = '';
+            }
+            const DDhomeProduct = document.getElementById('home-pagination')
+            if(DDhomeProduct){
+                DDhomeProduct.innerHTML = '';
+            }
+            return productCategory === query || productCategory.includes(query) || productTitle.includes(query);
+            });
+            if(typeof allProducts !== 'undefined') allProducts = filtered;
+            if(typeof productsData !== 'undefined') productsData = [...filtered];
+            if(typeof displayPage === 'function') displayPage(1);
+        })
+        .catch(err => console.error("11111خطأ في جلب البيانات", err));
+    }
+     menuLinks.forEach(link => {
+        
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            const mobileMee = document.querySelector('.acc-body')
+            const spinner = document.createElement('div');
+            spinner.innerHTML = `
+            <div id="custom-loader-spinner" style="position:fixed; top:0; left:0; width:100%; height:100%; z-index:9999; background:rgba(255,255,255,0.85); backdrop-filter:blur(2px); display:flex; justify-content:center; align-items:center;">
+            <div style="border:3px solid #f3f3f3; border-top:3px solid #000; border-radius:50%; width:50px; height:50px; animation: spin 0.8s linear infinite;"></div>
+            </div>
+            <style>
+            @keyframes spin {0% {transform:rotate(0deg);} 100% {transform:rotate(360deg);}}
+            </style>
+            `;
+            document.body.appendChild(spinner);
+            setTimeout(() => {
+            const categoryName = this.textContent.trim();
+            const query = categoryName.toLowerCase();
+            const pageTitle = document.querySelectorAll('.main-title, .page-title');
+            if(pageTitle.length > 0){
+            pageTitle.forEach(title => {
+                title.textContent = categoryName;
+            });
+            }
+            const isCatalogPage = document.getElementById('products-grid') !== null;
+            if(isCatalogPage){
+            filterCatalog(query);
+            history.pushState({view: 'category', query: query}, window.location.href)
+            } 
+            const activeSpinner = document.getElementById('custom-loader-spinner');
+            if(activeSpinner){
+            activeSpinner.parentElement.remove();    
+            }  
+            }, 2000)
+            
+        });
+     });
+      window.handleAppBack = function(){
+        
+        const homeGrid = document.getElementById('home-products-grid');
+        const homePagination = document.getElementById('home-pagination');
+        const isHomeActive = homeGrid && homeGrid.children.length > 0;
+
+        if(isHomeActive && homePagination  && typeof window.displayHomePage === 'function'){
+            const activeHomeBtn = homePagination.querySelector('.page-btn.active');
+            const currentHomePageNum = activeHomeBtn ? parseInt(activeHomeBtn.innerText.trim(), 10) : 1;
+            if(currentHomePageNum > 1){
+                window.displayHomePage(currentHomePageNum - 1);
+                return;
+            }
+        }
+        if(typeof currentPage !== 'undefined' && currentPage > 1 && typeof displayPage === 'function'){
+            displayPage(currentPage - 1);
+            return;
+        }
+        if(window.history.state && window.history.state.view === 'category'){
+            location.reload();
+            return;
+        }
+        location.reload();
+     }
+});
+       
+
+
+
+
+
+
+document.addEventListener('DOMContentLoaded', () => {
+    const menuLinks = document.querySelectorAll('.mega-col11 ul a, .acc-body11 a');
+    if(menuLinks.length === 0) return;
+    function filterCatalog(query){
+         fetch('data.json')
+        .then(res => res.json())
+        .then(products => {
+            const filtered = products.filter(product => {
+            const productCategory = (product.category || '').toLowerCase();
+            const productTitle = (product.title || '').toLowerCase();
+            const homeProduct = document.getElementById('home-products-grid')
+            if(homeProduct){
+                homeProduct.innerHTML = '';
+            }
+            const DDhomeProduct = document.getElementById('home-pagination')
+            if(DDhomeProduct){
+                DDhomeProduct.innerHTML = '';
+            }
+            return productCategory === query || productCategory.includes(query) || productTitle.includes(query);
+            });
+            if(typeof allProducts !== 'undefined') allProducts = filtered;
+            if(typeof productsData !== 'undefined') productsData = [...filtered];
+            if(typeof displayPage === 'function') displayPage(1);
+        })
+        .catch(err => console.error("11111خطأ في جلب البيانات", err));
+    }
+     menuLinks.forEach(link => {
+        
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            const mobileMee = document.querySelector('.acc-body11')
+            const spinner = document.createElement('div');
+            spinner.innerHTML = `
+            <div id="custom-loader-spinner" style="position:fixed; top:0; left:0; width:100%; height:100%; z-index:9999; background:rgba(255,255,255,0.85); backdrop-filter:blur(2px); display:flex; justify-content:center; align-items:center;">
+            <div style="border:3px solid #f3f3f3; border-top:3px solid #000; border-radius:50%; width:50px; height:50px; animation: spin 0.8s linear infinite;"></div>
+            </div>
+            <style>
+            @keyframes spin {0% {transform:rotate(0deg);} 100% {transform:rotate(360deg);}}
+            </style>
+            `;
+            document.body.appendChild(spinner);
+            setTimeout(() => {
+            const categoryName = this.getAttribute('data-category');
+            const query = categoryName ? categoryName.trim().toLowerCase() : this.textContent.trim().toLowerCase();
+            const pageTitle = document.querySelectorAll('.main-title, .page-title');
+            if(pageTitle.length > 0){
+            pageTitle.forEach(title => {
+                title.textContent = categoryName;
+            });
+            }
+            const isCatalogPage = document.getElementById('products-grid') !== null;
+            if(isCatalogPage){
+            filterCatalog(query);
+            history.pushState({view: 'category', query: query}, window.location.href)
+            } 
+            const activeSpinner = document.getElementById('custom-loader-spinner');
+            if(activeSpinner){
+            activeSpinner.parentElement.remove();    
+            }  
+            }, 2000)
+            
+        });
+     });
+      window.handleAppBack = function(){
+        
+        const homeGrid = document.getElementById('home-products-grid');
+        const homePagination = document.getElementById('home-pagination');
+        const isHomeActive = homeGrid && homeGrid.children.length > 0;
+
+        if(isHomeActive && homePagination  && typeof window.displayHomePage === 'function'){
+            const activeHomeBtn = homePagination.querySelector('.page-btn.active');
+            const currentHomePageNum = activeHomeBtn ? parseInt(activeHomeBtn.innerText.trim(), 10) : 1;
+            if(currentHomePageNum > 1){
+                window.displayHomePage(currentHomePageNum - 1);
+                return;
+            }
+        }
+        if(typeof currentPage !== 'undefined' && currentPage > 1 && typeof displayPage === 'function'){
+            displayPage(currentPage - 1);
+            return;
+        }
+        if(window.history.state && window.history.state.view === 'category'){
+            location.reload();
+            return;
+        }
+        location.reload();
+     }
+});
+       
+
+
+
+
+
+
+        
+
+     
+        
+
+    //"relatedIds":                                         اضافه عدد من الكاردات الصغيره
+    //"hasTimer":false,                                           مربع العداد
+    //"forWhom": "",                                         الوصف1
+    //"benefits": "",                                        الوصف2
+    //"howToUse": "",                                        الوصف3
+    //"forWhomAr": "",                                       الوصف عربي1
+    //"benefitsAr": "",                                      الوصف عرمبي2
+    //"howToUseAr":"",                                       الوصف عربي3
+    //"price": "20,000",                                     اذا المنتج بدون خصم فقط هذا
+    //"oldPrice": "20,000",                                  اذا كان المنتج بي خصم
+    //"size": "120g",                                        المربع الاسود 
+    //"skinType":,                                           المربع الاسود الثاني
+    //"isSizeSoldOut": true,                                 المربع الاسود المشطوب
+    //"isSkinSoldOut": true,                                 المربع الاسود الثاني المشطوب  
+    //"images": [ "samsung/img/img22.waep", ""]              اضافه عدد من الصور
+ /*   //"bundle":{                                           مصفوفة الاعلان 
+            "title": "ANUA Routine",
+            "items":[
+                {
+                    "id": 10,
+                    "title": "mohmmed1234kkd",
+                    "image": "/samsung/img/img24.webp",
+                    "price": "1,000 IQD",
+                    "oldPrice": "2,000",
+                    "isOutOfStock": true
+                },
+            ]
+        }
+        */
+
+
+
+        /*
+        "id":,
+        "title":"",
+        "brand":"",
+        "price": "45,000 IQD",
+        "oldPrice": "48,000 IQD",
+        "showRibbon": true,
+        "discountText": "SALE 7%",
+        "isOnSale": true,
+        "image":"",
+        "hoverImage":"",
+        "isSoldOut": false,
+
+
+
+
+
+        {
+        "id":293,
+        "title":"Caudalie Beauty Elixir",
+        "brand":"caudalie",
+        "price": "36,000 IQD",
+        "isSoldOut": true,
+        "image":"/samsung/img/img306.webp",
+        "hoverImage":"/samsung/img/img306.webp",
+        "relatedIds":[16,17,18,19,20,21],
+        "hasTimer":false,
+       },
+        */
+       
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+      
