@@ -1,0 +1,1982 @@
+[
+ {
+        "id": 1000,
+        "title": "A 313 Cream",
+        "brand": "A 313",
+        "price": "30,000 IQD",
+        "image": "/samsung/img/img23.webp",
+        "hoverImage": "/samsung/img/(23).webp",
+        "isSoldOut": true,
+        "category": "Cleansers"
+    },
+     {
+        "id": 1001,
+        "title": "Abib Collagen Eye Patch Jericho Rose Jelly",
+        "brand": "ABIB",
+        "price": "24,000 IQD",
+        "image": "/samsung/img/img21.webp",
+        "hoverImage": "/samsung/img/21(1).webp",
+        "isSoldOut": false,
+        "category": "Cleansers"
+
+    },
+       {
+        "id": 1003,
+        "title": "Abib Eye Patches Duo",
+        "brand": "ABIB",
+        "price": "45,000 IQD",
+        "oldPrice": "48,500 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/home1.webp",
+        "hoverImage": "/samsung/img/home1.webp",
+        "isSoldOut": false,
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "category": "Cleansers"
+    },
+      {
+        "id": 1004,
+        "title": "Abib PDRN Retinal Eye Patch Glow Jelly",
+        "brand": "ABIB",
+        "price": "24,500 IQD",
+        "image": "/samsung/img/img13.webp",
+        "hoverImage": "/samsung/img/(13).webp",
+        "isSoldOut": false
+    },
+     {
+        "id": 1005,
+        "title": "ABOUT_TONE Makeup Spatula",
+        "brand": "ABOUT_TONE",
+        "price": "11,000 IQD",
+        "image": "/samsung/img/img26.webp",
+        "hoverImage": "/samsung/img/(26).webp",
+        "isSoldOut": false
+    },
+    {
+        "id": 1006,
+        "title": "Adaye Barely-There Tampons",
+        "brand": "ADAYE",
+        "price": "11,500 IQD",
+        "image": "/samsung/img/img27.webp",
+        "hoverImage": "/samsung/img/(27).webp",
+        "isSoldOut": false
+    },
+     {
+        "id": 1007,
+        "title": "Adaye Organic Cotton Pads Regular",
+        "brand": "ADAYE",
+        "price": "14,000 IQD",
+        "image": "/samsung/img/img30.webp",
+        "hoverImage": "/samsung/img/(30).webp",
+        "isSoldOut": false
+    },
+     {
+        "id": 1008,
+        "title": "Adaye Organic Cotton Pads Super",
+        "brand": "ADAYE",
+        "price": "14,000 IQD",
+        "image": "/samsung/img/img31.webp",
+        "hoverImage": "/samsung/img/(31).webp",
+        "isSoldOut": false
+    },
+      {
+        "id": 1009,
+        "title": "Adaye Organic Cotton Pantyliners",
+        "brand": "ADAYE",
+        "price": "6,000 IQD",
+        "oldPrice": "8,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img32.webp",
+        "hoverImage": "/samsung/img/(32).webp",
+        "isSoldOut": false,
+        "showRibbon": true,
+        "discountText": "SALE 25%"
+    },
+    {
+        "id": 1010,
+        "title": "AIPPO Hydrating Ampoule",
+        "brand": "AIPPO",
+        "price": "18,000 IQD",
+        "oldPrice": "20,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img33.webp",
+        "hoverImage": "/samsung/img/(33).webp",
+        "isSoldOut": false,
+        "showRibbon": true,
+        "discountText": "SALE 25%"
+    },
+       {
+        "id": 1011,
+        "title": "Anua 3 Ceramide Panthenol Moisture Barrier Cream",
+        "brand": "ANUA",
+        "price": "29,000 IQD",
+        "image": "/samsung/img/img35.webp",
+        "hoverImage": "/samsung/img/(35).webp",
+        "isSoldOut": false
+    },
+     {
+        "id": 1012,
+        "title": "Anua 8 Hyaluronic Acid Hydrating Gentle Foaming Cleanser",
+        "brand": "ANUA",
+        "price": "19,000 IQD",
+        "image": "/samsung/img/img37.webp",
+        "hoverImage": "/samsung/img/(37).webp",
+        "isSoldOut": false
+    },
+     {
+        "id": 1013,
+        "title": "Anua 8 Hyaluronic Acid Moisturizing Gentle Gel Cleanser",
+        "brand": "ANUA",
+        "price": "19,000 IQD",
+        "image": "/samsung/img/img38.webp",
+        "hoverImage": "/samsung/img/(38).webp",
+        "isSoldOut": false
+    },
+    {
+        "id": 1014,
+        "title": "Anua Azelaic 10 Hyaluron Redness Soothing Pad",
+        "brand": "ANUA",
+        "price": "28,000 IQD",
+        "image": "/samsung/img/img40.webp",
+        "hoverImage": "/samsung/img/(40).webp",
+        "isSoldOut": false
+    },
+      {
+        "id": 1015,
+        "title": "ANUA Azelaic Acid 10 Hyaluron Redness Soothing Serum",
+        "brand": "ANUA",
+        "price": "From 13,000 IQD",
+        "image": "/samsung/img/img41.webp",
+        "hoverImage": "/samsung/img/(41).webp",
+        "isSoldOut": false,
+        "hasOptions": true,
+        "variants": [
+            {
+                "id": "v1",
+                "sku": "000324",
+                "name": "30ml",
+                "image": "/samsung/img/img41.webp",
+                "price": "28,000 IQD"
+            },
+            {
+                "id": "v2",
+                "name": "10ml",
+                "image": "/samsung/img/(41).webp",
+                "price": "13,000 IQD"
+            }
+        ]
+    },
+    {
+        "id": 1016,
+        "title": "Anua Azelaic Acid 3 Cica Skin Clarifying Toner",
+        "brand": "ANUA",
+        "price": "28,000 IQD",
+        "image": "/samsung/img/img42.webp",
+        "hoverImage": "/samsung/img/(42).webp",
+        "isSoldOut": false
+    },
+      {
+        "id": 1017,
+        "title": "Anua BHA 2% Gentle Exfoliating Toner",
+        "brand": "ANUA",
+        "price": "26,500 IQD",
+        "image": "/samsung/img/(43).webp",
+        "hoverImage": "/samsung/img/img43.webp",
+        "isSoldOut": false
+    },
+      {
+        "id": 1018,
+        "title": "Anua Birch 70 Moisture Boosting Toner",
+        "brand": "ANUA",
+        "price": "29,000 IQD",
+        "image": "/samsung/img/img44.webp",
+        "hoverImage": "/samsung/img/img44.webp",
+        "isSoldOut": false
+    },
+      {
+        "id": 1019,
+        "title": "Anua Birch Moisture Boosting Pad",
+        "brand": "ANUA",
+        "price": "27,000 IQD",
+        "oldPrice": "32,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img45.webp",
+        "hoverImage": "/samsung/img/(45).webp",
+        "isSoldOut": false,
+        "showRibbon": true,
+        "discountText": "SALE 25%"
+    },
+      {
+        "id": 1020,
+        "title": "Anua Birch Moisture Sheet Mask",
+        "brand": "ANUA",
+        "price": "From 3,500 IQD",
+        "image": "/samsung/img/img46.webp",
+        "hoverImage": "/samsung/img/(46).webp",
+        "isSoldOut": false,
+        "hasOptions": true,
+        "variants": [
+            {
+                "id": "v3",
+                "name": "10 Sheets",
+                "image": "/samsung/img/img46.webp",
+                "price": "32,000 IQD"
+            },
+            {
+                "id": "v4",
+                "name": "1 Single Sheet",
+                "image": "/samsung/img/(46).webp",
+                "price": "3,500 IQD"
+            }
+        ]
+    },
+     {
+        "id": 1021,
+        "title": "Anua Heartleaf 70 Daily Lotion",
+        "brand": "ANUA",
+        "price": "29,000 IQD",
+        "image": "/samsung/img/img49.webp",
+        "hoverImage": "/samsung/img/(49).webp",
+        "isSoldOut": false
+    },
+     {
+        "id": 1022,
+        "title": "Anua Heartleaf 70% Soothing Cream",
+        "brand": "ANUA",
+        "price": "27,000 IQD",
+        "oldPrice": "33,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img52.webp",
+        "hoverImage": "/samsung/img/(52).webp",
+        "isSoldOut": false,
+        "showRibbon": true,
+        "discountText": "SALE 25%"
+    },
+     {
+        "id": 1023,
+        "title": "Anua Heartleaf 77 Clear Pad",
+        "brand": "ANUA",
+        "price": "25,000 IQD",
+        "oldPrice": "28,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img53.webp",
+        "hoverImage": "/samsung/img/(53).webp",
+        "isSoldOut": false,
+        "showRibbon": true,
+        "discountText": "SALE 25%"
+    },
+    {
+        "id": 1024,
+        "title": "Anua Heartleaf 77% Soothing Toner",
+        "brand": "ANUA",
+        "price": "From 6,000 IQD",
+        "image": "/samsung/img/img54.webp",
+        "hoverImage": "/samsung/img/(54).webp",
+        "isSoldOut": false,
+        "hasOptions": true,
+        "variants": [
+            {
+                "id": "v1",
+                "sku": "00027",
+                "name": "40ml",
+                "image": "/samsung/img/img54.webp",
+                "price": "6,000 IQD",
+                "variantSoldOut": true
+            },
+            {
+                "id": "v2",
+                "sku": "00026",
+                "name": "250ml",
+                "image": "/samsung/img/(54).webp",
+                "price": "24,500 IQD"
+            },
+            {
+                "id": "v3",
+                "sku": "00028",
+                "name": "JUMBO 500ml",
+                "image": "/samsung/img/img54.webp",
+                "price": "39,500 IQD",
+                "variantSoldOut": true
+            }
+        ]
+    },
+     {
+        "id": 1025,
+        "title": "Anua Heartleaf 80% Soothing Ampoule",
+        "brand": "ANUA",
+        "price": "19,000 IQD",
+        "oldPrice": "26,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img55.webp",
+        "hoverImage": "/samsung/img/(55).webp",
+        "isSoldOut": false,
+        "showRibbon": true,
+        "discountText": "SALE 25%"
+    },
+        {
+        "id": 1026,
+        "title": "Anua Heartleaf Cream Mask Night Solution",
+        "brand": "ANUA",
+        "price": "From 3,500 IQD",
+        "image": "/samsung/img/img56.webp",
+        "hoverImage": "/samsung/img/(56).webp",
+        "isSoldOut": false,
+        "hasOptions": true,
+        "variants": [
+            {
+                "id": "v1",
+                "name": "10 Sheets",
+                "image": "/samsung/img/img56.webp",
+                "price": "32,000 IQD"
+            },
+            {
+                "id": "v2",
+                "name": "1 Single Sheet",
+                "image": "/samsung/img/(56).webp",
+                "price": "3,500 IQD"
+            }
+        ]
+    },
+     {
+        "id": 1027,
+        "title": "Anua Heartleaf Quercetionl Pore Deep Cleansing Foom Heartleaf + BHA",
+        "brand": "ANUA",
+        "price": "20,000 IQD",
+        "image": "/samsung/img/img62.webp",
+        "hoverImage": "/samsung/img/(62).webp",
+        "isSoldOut": false
+    },
+    {
+        "id": 1028,
+        "title": "Anua Niacinamide 10% + TXA 4% Serum",
+        "brand": "ANUA",
+        "price": "27,000 IQD",
+        "image": "/samsung/img/img65.webp",
+        "hoverImage": "/samsung/img/(65).webp",
+        "isSoldOut": false
+    },
+     {
+       "id": 1029,
+        "title": "Anua Niacinamide 5 TXA Brightening Pad",
+        "brand": "ANUA",
+        "price": "28,000 IQD",
+        "image": "/samsung/img/img66.webp",
+        "hoverImage": "/samsung/img/(66).webp",
+        "isSoldOut": false
+    },
+      {
+        "id": 1030,
+        "title": "Anua PDRN + Hyaluronic Acid Capsule 100 Serum",
+        "brand": "ANUA",
+        "price": "26,250 IQD",
+        "image": "/samsung/img/img67.webp",
+        "hoverImage": "/samsung/img/img67.webp",
+        "isSoldOut": false
+    },
+      {
+        "id": 1031,
+        "title": "Anua PDRN 100 Hyaluronic Acid Glow Pad",
+        "brand": "ANUA",
+        "price": "25,000 IQD",
+        "image": "/samsung/img/img68.avif",
+        "hoverImage": "/samsung/img/(68).webp",
+        "isSoldOut": false
+    },
+    {
+        "id": 1032,
+        "title": "Anua PDRN Hyaluronic Acid Moisturizing Cleaning Foam",
+        "brand": "ANUA",
+        "price": "20,000 IQD",
+        "image": "/samsung/img/img70.webp",
+        "hoverImage": "/samsung/img/(70).webp",
+        "isSoldOut": false,
+        "isNew": true
+    },
+     {
+        "id": 1033,
+        "title": "Anua Peach 70 Niacin Serum",
+        "brand": "ANUA",
+        "price": "27,500 IQD",
+        "image": "/samsung/img/img73.webp",
+        "hoverImage": "/samsung/img/(73).webp",
+        "isSoldOut": false
+    },
+    {
+        "id": 1034,
+        "title": "Anua Peach 77 Niacin Conditioning Milk",
+        "brand": "ANUA",
+        "price": "24,000 IQD",
+        "oldPrice": "29,750 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img74.webp",
+        "hoverImage": "/samsung/img/(74).webp",
+        "isSoldOut": false,
+        "showRibbon": true,
+        "discountText": "SALE 25%"
+    },
+    {
+        "id": 1035,
+        "title": "Anua Peach 77 Niacin Essence Toner",
+        "brand": "ANUA",
+        "price": "27,000 IQD",
+        "image": "/samsung/img/img76.webp",
+        "hoverImage": "/samsung/img/(76).webp",
+        "isSoldOut": false
+    },
+    {
+       "id": 1036,
+        "title": "ANUA Retinol 0.3% + Niacin Renewing Serum",
+        "brand": "ANUA",
+        "price": "29,000 IQD",
+        "oldPrice": "32,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img79.webp",
+        "hoverImage": "/samsung/img/(79).webp",
+        "isSoldOut": false,
+        "showRibbon": true,
+        "discountText": "SALE 25%"
+    },
+     {
+       "id": 1037,
+        "title": "ANUA Rice 70 Glow Milky Toner",
+        "brand": "ANUA",
+        "price": "From 11,000 IQD",
+        "image": "/samsung/img/img81.webp",
+        "hoverImage": "/samsung/img/(81).webp",
+        "isSoldOut": false,
+        "hasOptions": true,
+        "variants": [
+            {
+                "id": "v1",
+                "name": "250ml",
+                "image": "/samsung/img/(81).webp",
+                "price": "28,250 IQD",
+                "variantSoldOut": true
+            },
+            {
+                "id": "v2",
+                "name": "40ml",
+                "image": "/samsung/img/img81.webp",
+                "price": "11,000 IQD"
+            }
+        ]
+    },
+     {
+       "id": 1038,
+        "title": "ANUA Rice 70 Intensive Moistuizing Milk (Moisturizer)",
+        "brand": "ANUA",
+        "price": "26,000 IQD",
+        "image": "/samsung/img/img82.webp",
+        "hoverImage": "/samsung/img/(82).webp",
+        "isSoldOut": false
+    },
+    {
+       "id": 1039,
+        "title": "ANUA Rice Enzyme Brightening Cleansing Powder",
+        "brand": "ANUA",
+        "price": "24,000 IQD",
+        "image": "/samsung/img/img83.webp",
+        "hoverImage": "/samsung/img/img83.webp",
+        "isSoldOut": false
+    },
+     {
+       "id": 1040,
+        "title": "ANUA Triple Acid Spot Care Microdart Patch",
+        "brand": "ANUA",
+        "price": "20,000 IQD",
+        "image": "/samsung/img/img84.webp",
+        "hoverImage": "/samsung/img/(84).webp",
+        "isSoldOut": false
+    },
+    {
+       "id": 1041,
+        "title": "ANUA Ultra-Thin Spot Cover Patch 75 Patches",
+        "brand": "ANUA",
+        "price": "20,000 IQD",
+        "image": "/samsung/img/img85.webp",
+        "hoverImage": "/samsung/img/(85).webp",
+        "isSoldOut": false
+    },
+     {
+       "id": 1042,
+        "title": "ANUA Zero-CAST Moisturizing Finish Sunscreen SPF 50+ PA++++",
+        "brand": "ANUA",
+        "price": "24,500 IQD",
+        "image": "/samsung/img/img89.webp",
+        "hoverImage": "/samsung/img/(89).webp",
+        "isSoldOut": false
+    },
+    {
+       "id": 1043,
+        "title": "Aqua Filter Water Universal 7 layers Filter بفلتر ومنقي ماء بسيع طبقات للتصفيه",
+        "brand": "AQUA FILTER",
+        "price": "From 11,750 IQD",
+        "image": "/samsung/img/img99.webp",
+        "hoverImage": "/samsung/img/(99).webp",
+        "isSoldOut": false,
+        "hasOptions": true,
+        "variants": [
+            {
+                "id": "v1",
+                "name": "Silver",
+                "image": "/samsung/img/99(3).webp",
+                "price": "25,000 IQD"
+            },
+            {
+                "id": "v2",
+                "name": "Black",
+                "image": "/samsung/img/99(2).webp",
+                "price": "25,000 IQD"
+            },
+             {
+                "id": "v3",
+                "name": "Water Filter Replacement",
+                "image": "/samsung/img/99(1).webp",
+                "price": "11,750 IQD"
+            }
+        ]
+    },
+     {
+       "id": 1044,
+        "title": "Arencia Calendula Rice Mochi Cleanser",
+        "brand": "ARENCIA",
+        "price": "26,000 IQD",
+        "image": "/samsung/img/img100.webp",
+        "hoverImage": "/samsung/img/(100).webp",
+        "isSoldOut": false
+    },
+     {
+       "id": 1045,
+        "title": "Arencia Fresh Cloud Body & Scalp Scrub Lavender & Pear",
+        "brand": "ARENCIA",
+        "price": "25,000 IQD",
+        "image": "/samsung/img/img101.webp",
+        "hoverImage": "/samsung/img/(101).webp",
+        "isSoldOut": false
+    },
+     {
+       "id": 1046,
+        "title": "Arencia Fresh Cloud Body Scrub Geranium & Primrose",
+        "brand": "ARENCIA",
+        "price": "25,000 IQD",
+        "image": "/samsung/img/img102.webp",
+        "hoverImage": "/samsung/img/(102).webp",
+        "isSoldOut": false
+    },
+    {
+       "id": 1047,
+        "title": "Arencia Fresh Green Rice Mochi Cleanser",
+        "brand": "ARENCIA",
+        "price": "26,000 IQD",
+        "image": "/samsung/img/img103.webp",
+        "hoverImage": "/samsung/img/(103).webp",
+        "isSoldOut": false
+    },
+     {
+       "id": 1048,
+        "title": "Arencia Fresh Rosehip Rice Mochi Cleanser",
+        "brand": "ARENCIA",
+        "price": "26,000 IQD",
+        "image": "/samsung/img/img104.webp",
+        "hoverImage": "/samsung/img/(104).webp",
+        "isSoldOut": false
+    },
+    {
+       "id": 1049,
+        "title": "Arencia Hyssop Fume Balm",
+        "brand": "ARENCIA",
+        "price": "23,000 IQD",
+        "image": "/samsung/img/img105.webp",
+        "hoverImage": "/samsung/img/(105).webp",
+        "isSoldOut": false
+    },
+    {
+       "id": 1050,
+        "title": "Arencia NAD + Booster Shot Face and Eye Moisturizer",
+        "brand": "ARENCIA",
+        "price": "24,000 IQD",
+        "image": "/samsung/img/home2.webp",
+        "hoverImage": "/samsung/img/home(2).webp",
+        "isSoldOut": false,
+        "isNew": true
+    },
+      {
+       "id": 1051,
+        "title": "Arencia Rice Mucin Cleanser",
+        "brand": "ARENCIA",
+        "price": "26,000 IQD",
+        "image": "/samsung/img/img108.webp",
+        "hoverImage": "/samsung/img/(108).webp",
+        "isSoldOut": false
+    },
+     {
+       "id": 1052,
+        "title": "AROMATICA Rosemary Root Enhancer",
+        "brand": "AROMATICA",
+        "price": "19,000 IQD",
+        "image": "/samsung/img/img111.webp",
+        "hoverImage": "/samsung/img/(111).webp",
+        "isSoldOut": false
+    },
+     {
+       "id": 1053,
+        "title": "As I Am Classic DoubleButter Cream",
+        "brand": "AS I AM",
+        "price": "20,000 IQD",
+        "image": "/samsung/img/img114.webp",
+        "hoverImage": "/samsung/img/(114).webp",
+        "isSoldOut": false
+    },
+     {
+       "id": 1054,
+        "title": "As I Am Long & Luxe Conditioner",
+        "brand": "AS I AM",
+        "price": "24,500 IQD",
+        "image": "/samsung/img/img118.webp",
+        "hoverImage": "/samsung/img/img118.webp",
+        "isSoldOut": false
+    },
+     {
+       "id": 1055,
+        "title": "As I Am Long & Luxe Gro Yogurt Leave In Conditioner",
+        "brand": "AS I AM",
+        "price": "21,000 IQD",
+        "image": "/samsung/img/img119.webp",
+        "hoverImage": "/samsung/img/img119.webp",
+        "isSoldOut": false
+    },
+      {
+       "id": 1056,
+        "title": "As I Am Long & Luxe Strengthening Shampoo",
+        "brand": "AS I AM",
+        "price": "23,000 IQD",
+        "image": "/samsung/img/img120.webp",
+        "hoverImage": "/samsung/img/img120.webp",
+        "isSoldOut": false
+    },
+      {
+       "id": 1057,
+        "title": "As I Am Rice Water Conditioner",
+        "brand": "AS I AM",
+        "price": "21,000 IQD",
+        "image": "/samsung/img/img121.webp",
+        "hoverImage": "/samsung/img/(121).webp",
+        "isSoldOut": false
+    },
+      {
+       "id": 1058,
+        "title": "As I Am Rice Water Micellar Shampoo",
+        "brand": "AS I AM",
+        "price": "21,000 IQD",
+        "image": "/samsung/img/img122.webp",
+        "hoverImage": "/samsung/img/(122).webp",
+        "isSoldOut": false
+    },
+    {
+       "id": 1059,
+        "title": "As I Am Rosemary Oil",
+        "brand": "AS I AM",
+        "price": "19,500 IQD",
+        "image": "/samsung/img/img123.webp",
+        "hoverImage": "/samsung/img/img123.webp",
+        "isSoldOut": false
+    },
+      {
+       "id": 1060,
+        "title": "As I Am Rosemary Shampoo",
+        "brand": "AS I AM",
+        "price": "21,000 IQD",
+        "image": "/samsung/img/img124.webp",
+        "hoverImage": "/samsung/img/img124.webp",
+        "isSoldOut": false
+    },
+      {
+       "id": 1061,
+        "title": "As I Am Rosemary Styling Mousse",
+        "brand": "AS I AM",
+        "price": "19,750 IQD",
+        "image": "/samsung/img/img125.webp",
+        "hoverImage": "/samsung/img/img125.webp",
+        "isSoldOut": false
+    },
+      {
+       "id": 1062,
+        "title": "As I Am Rosemary Water EAU",
+        "brand": "AS I AM",
+        "price": "28,000 IQD",
+        "image": "/samsung/img/img126.webp",
+        "hoverImage": "/samsung/img/img126.webp",
+        "isSoldOut": false
+    },
+   {
+        "id": 1063,
+        "title": "ATOPALM Kids Honey Lotion",
+        "brand": "ATOPALM",
+        "price": "25,000 IQD",
+        "image": "/samsung/img/img127.webp",
+        "hoverImage": "/samsung/img/img127.webp",
+        "isSoldOut": false,
+        "isNew": true
+    },
+      {
+       "id": 1064,
+        "title": "AXIS-Y Care-Heart My Type Duo Cream",
+        "brand": "AXIS-Y",
+        "price": "39,000 IQD",
+        "image": "/samsung/img/img128.webp",
+        "hoverImage": "/samsung/img/(128).webp",
+        "isSoldOut": false
+    },
+     {
+       "id": 1065,
+        "title": "AXIS-Y Dark Spot Correcting Glow Cream",
+        "brand": "AXIS-Y",
+        "price": "20,000 IQD",
+        "image": "/samsung/img/img130.webp",
+        "hoverImage": "/samsung/img/(130).webp",
+        "isSoldOut": false
+    },
+      {
+       "id": 1066,
+        "title": "AXIS-Y Dark Spot Correcting Glow Serum",
+        "brand": "AXIS-Y",
+        "price": "17,750 IQD",
+        "image": "/samsung/img/img131.webp",
+        "hoverImage": "/samsung/img/(131).webp",
+        "isSoldOut": false
+    },
+      {
+       "id": 1067,
+        "title": "AXIS-Y Quinoa One Step Balanced Gel Cleanser",
+        "brand": "AXIS-Y",
+        "price": "24,000 IQD",
+        "image": "/samsung/img/img135.webp",
+        "hoverImage": "/samsung/img/(135).webp",
+        "isSoldOut": false
+    },
+     {
+       "id": 1068,
+        "title": "AXIS-Y TXA 2.5% Intensive Brightening Cream",
+        "brand": "AXIS-Y",
+        "price": "28,000 IQD",
+        "image": "/samsung/img/img138.webp",
+        "hoverImage": "/samsung/img/(138).webp",
+        "isSoldOut": false
+    },
+     {
+       "id": 1069,
+        "title": "AXIS-Y Vita Glow Lip Oil",
+        "brand": "AXIS-Y",
+        "price": "15,500 IQD",
+        "image": "/samsung/img/img140.webp",
+        "hoverImage": "/samsung/img/(140).webp",
+        "isSoldOut": false,
+        "hasOptions": true,
+        "variants": [
+            {
+                "id": "v1",
+                "name": "Chilled Berry 4ml",
+                "image": "/samsung/img/140(1).webp",
+                "price": "15,500 IQD",
+                "variantSoldOut": true
+        
+            },
+            {
+                "id": "v2",
+                "name": "Cozy Fiy 4ml",
+                "image": "/samsung/img/140(2).webp",
+                "price": "15,500 IQD",
+                "variantSoldOut": true
+            },
+            {
+                "id": "v3",
+                "name": "Dreamy Olive 4ml",
+                "image": "/samsung/img/140(3).webp",
+                "price": "15,500 IQD"
+            }
+        ]
+    },
+      {
+       "id": 1070,
+        "title": "A'piou Raspberry Hair Vinegar",
+        "brand": "A'PIEU",
+        "price": "13,000 IQD",
+        "image": "/samsung/img/img141.webp",
+        "hoverImage": "/samsung/img/(141).webp",
+        "isSoldOut": false
+    },
+       {
+       "id": 1071,
+        "title": "Batiste Dry Shampoo Fresh Breezy Citrus",
+        "brand": "BATISTE",
+        "price": "7,500 IQD",
+        "image": "/samsung/img/img148.webp",
+        "hoverImage": "/samsung/img/(148).webp",
+        "isSoldOut": false
+    },
+       {
+       "id": 1072,
+        "title": "Batiste Dry Shampoo Original Classic Fresh",
+        "brand": "BATISTE",
+        "price": "7,500 IQD",
+        "image": "/samsung/img/img150.webp",
+        "hoverImage": "/samsung/img/(150).webp",
+        "isSoldOut": false
+    },
+    {
+       "id": 1073,
+        "title": "Batiste Tropical Dry Shampoo Coconut & Exotic",
+        "brand": "BATISTE",
+        "price": "7,500 IQD",
+        "image": "/samsung/img/img154.webp",
+        "hoverImage": "/samsung/img/(154).webp",
+        "isSoldOut": false
+    },
+     {
+       "id": 1074,
+        "title": "Beauty Of Joseon Matte Sun Stick Mugwort+Camelia SPF 50",
+        "brand": "BEAUTY OF JOSEON",
+        "price": "22,000 IQD",
+        "image": "/samsung/img/img159.webp",
+        "hoverImage": "/samsung/img/(159).webp",
+        "isSoldOut": false
+    },
+     {
+       "id": 1075,
+        "title": "Beauty Of Joseon Ground Rice and Honey Glow Mask",
+        "brand": "BEAUTY OF JOSEON",
+        "price": "19,550 IQD",
+        "oldPrice": "23,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img174.webp",
+        "hoverImage": "/samsung/img/(174).webp",
+        "isSoldOut": false,
+        "showRibbon": true,
+        "discountText": "SALE 25%"
+    },
+     {
+       "id": 1076,
+        "title": "Beauty Of Joseon Hanbang Serum Discovery Kit EXPIRATION",
+        "brand": "BEAUTY OF JOSEON",
+        "price": "21,000 IQD",
+        "oldPrice": "28,750 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img175.webp",
+        "hoverImage": "/samsung/img/(175).webp",
+        "isSoldOut": false,
+        "showRibbon": true,
+        "discountText": "SALE 25%"
+    },
+      {
+       "id": 1077,
+        "title": "Beauty Of Joseon Radiance Cleansing Balm",
+        "brand": "BEAUTY OF JOSEON",
+        "price": "19,000 IQD",
+        "oldPrice": "23,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img176.webp",
+        "hoverImage": "/samsung/img/(176).webp",
+        "isSoldOut": false,
+        "showRibbon": true,
+        "discountText": "SALE 25%"
+    },
+        {
+       "id": 1078,
+        "title": "Beauty Of Joseon Red Bean Refreshing Pore Mask",
+        "brand": "BEAUTY OF JOSEON",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "22,000 IQD",
+        "oldPrice": "26,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img177.webp",
+        "hoverImage": "/samsung/img/(177).webp",
+        "isSoldOut": false
+    },
+     {
+       "id": 1079,
+        "title": "Beauty Of Joseon Relief Sun Aqua-fresh",
+        "brand": "BEAUTY OF JOSEON",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "18,000 IQD",
+        "oldPrice": "22,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img179.webp",
+        "hoverImage": "/samsung/img/(179).webp",
+        "isSoldOut": false
+    },
+        {
+       "id": 1080,
+        "title": "Beauty Of Joseon Relief Sun: Rice + Probiotics (SPF50+ PA++++)",
+        "brand": "BEAUTY OF JOSEON",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "19,000 IQD",
+        "oldPrice": "22,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img180.webp",
+        "hoverImage": "/samsung/img/(180).webp",
+        "isSoldOut": false
+    },
+      {
+       "id": 1081,
+        "title": "Beauty Of Joseon Revive Under Eye Patch",
+        "brand": "BEAUTY OF JOSEON",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "21,000 IQD",
+        "oldPrice": "25,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img181.webp",
+        "hoverImage": "/samsung/img/(181).webp",
+        "isSoldOut": false
+    },
+       {
+       "id": 1082,
+        "title": "Bergs Potter Helena",
+        "brand": "N.U.R.A.B.O",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "24,000 IQD",
+        "oldPrice": "29,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img184.webp",
+        "hoverImage": "/samsung/img/(184).webp",
+        "isSoldOut": false
+    },
+     {
+        "id": 1083,
+        "title": "Bergs Potter Hoff",
+        "brand": "N.U.R.A.B.O",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "From 8,000 IQD",
+        "oldPrice": "10,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img185.webp",
+        "hoverImage": "/samsung/img/(185).webp",
+        "isSoldOut": false,
+        "hasOptions": true,
+        "variants": [
+            {
+                "id": "v1",
+                "name": "18cm diameter (no saucer)",
+                "image": "/samsung/img/img185.webp",
+                "price": "30,000 IQD",
+                "variantSoldOut": false
+            },
+            {
+                "id": "v2",
+                "name": "8cm Grey pot with raw terracotta saucer",
+               "image": "/samsung/img/185(1).webp",
+                "price": "10,000 IQD",
+                "variantSoldOut": true
+            },
+             {
+                "id": "v3",
+                "name": "8cm Grey pot with glazed green saucer",
+               "image": "/samsung/img/(185).webp",
+                "price": "16,000 IQD",
+                "variantSoldOut": true
+            },
+             {
+                "id": "v4",
+                "name": "8cm Grey pot (no saucer)",
+               "image": "/samsung/img/img185.webp",
+                "price": "10,000 IQD",
+                "variantSoldOut": true
+            }
+        ]
+
+    },
+    {
+       "id": 1084,
+        "title": "Bergs Potter Julie",
+        "brand": "N.U.R.A.B.O",
+        "price": "From 9,000 IQD",
+        "oldPrice": "11,000 IQD",
+        "isOnSale": true,
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "image": "/samsung/img/186(2).webp",
+        "hoverImage": "/samsung/img/(186).webp",
+        "isSoldOut": false,
+        "hasOptions": true,
+        "variants": [
+            {
+                "id": "v1",
+                "name": "Rosa(raw)10cm diameter",
+                "image": "/samsung/img/186(1).webp",
+                "price": "9,000 IQD",
+                "variantSoldOut": true
+        
+            },
+            {
+                "id": "v2",
+                "name": "Rosa(raw)12cm diameter",
+                "image": "/samsung/img/186(2).webp",
+                "price": "11,000 IQD",
+                "variantSoldOut": false
+            },
+            {
+                "id": "v3",
+                "name": "Rosa(raw)17cm diameter",
+                "image": "/samsung/img/(186).webp",
+                "price": "19,000 IQD",
+                "variantSoldOut": true
+            },
+            {
+                "id": "v4",
+                "name": "Rosa(raw)21cm diameter",
+                "image": "/samsung/img/186(4).webp",
+                "price": "26,000 IQD",
+                "variantSoldOut": true
+            },
+            {
+                "id": "v5",
+                "name": "Glazed Emerald Green 11cm",
+                "image": "/samsung/img/img186.webp",
+                "price": "21,000 IQD",
+                "variantSoldOut": true
+            },
+            {
+                "id": "v6",
+                "name": "Glazed Emerald Green 19cm",
+                "image": "/samsung/img/186(6).webp",
+                "price": "45,000 IQD",
+                "variantSoldOut": true
+            }
+        ]
+    },
+     {
+        "id": 1085,
+        "title": "BIODANCE Hydro Cera-nol Real Deep Mask",
+        "brand": "BIODANCE",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "From 6,000 IQD",
+        "oldPrice": "7,500 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img193.webp",
+        "hoverImage": "/samsung/img/(193).webp",
+        "isSoldOut": false,
+        "hasOptions": true,
+        "variants": [
+            {
+                "id": "v1",
+                "name": "Single Sheet",
+                "image": "/samsung/img/img193.webp",
+                "price": "7,500 IQD",
+                "variantSoldOut": false
+            },
+            {
+                "id": "v2",
+                "name": "Pack of 4",
+               "image": "/samsung/img/(193).webp",
+                "price": "30,000 IQD",
+                "variantSoldOut": false
+            }
+        ]
+
+    },
+     {
+        "id": 1086,
+        "title": "BIODANCE Refreshing Sea Kelp Real Deep Mask",
+        "brand": "BIODANCE",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "From 6,500 IQD",
+        "oldPrice": "7,500 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img195.webp",
+        "hoverImage": "/samsung/img/(195).webp",
+        "isSoldOut": false,
+        "hasOptions": true,
+        "variants": [
+            {
+                "id": "v1",
+                "name": "Single Sheet",
+                "image": "/samsung/img/img195.webp",
+                "price": "7,500 IQD",
+                "variantSoldOut": false
+            },
+            {
+                "id": "v2",
+                "name": "Pack of 4",
+               "image": "/samsung/img/195(2).webp",
+                "price": "30,000 IQD",
+                "variantSoldOut": false
+            }
+        ]
+
+    },
+     {
+        "id": 1087,
+        "title": "BIODANCE Rejuvenating Caviar PDRN Real Deep Mask",
+        "brand": "BIODANCE",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "From 6,500 IQD",
+        "oldPrice": "7,500 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img196.webp",
+        "hoverImage": "/samsung/img/(196).webp",
+        "isSoldOut": false,
+        "hasOptions": true,
+        "variants": [
+            {
+                "id": "v1",
+                "name": "Pack of 4",
+                "image": "/samsung/img/196(1).webp",
+                "price": "30,000 IQD",
+                "variantSoldOut": false
+            },
+            {
+                "id": "v2",
+                "name": "Single Sheet",
+               "image": "/samsung/img/img196.webp",
+                "price": "7,500 IQD",
+                "variantSoldOut": false
+            }
+        ]
+
+    },
+     {
+       "id": 1088,
+        "title": "Bioderma Atoderm Cream Ultra for Normal to Dry Sensitive Skin",
+        "brand": "BIODERMA",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "27,200 IQD",
+        "oldPrice": "32,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img197.webp",
+        "hoverImage": "/samsung/img/(197).webp",
+        "isSoldOut": false
+    },
+     {
+        "id": 1089,
+        "title": "Bioderma Atoderm Stick Levres Ultra-Moisturising Lip Balm",
+        "brand": "BIODERMA",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "15,300 IQD",
+        "oldPrice": "18,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img198.webp",
+        "hoverImage": "/samsung/img/(198).webp",
+        "isSoldOut": false,
+        "isNew": true
+    },
+     {
+        "id": 1090,
+        "title": "Bioderma Hydrabio Hyalu + Serum",
+        "brand": "BIODERMA",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "39,100 IQD",
+        "oldPrice": "46,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img200.webp",
+        "hoverImage": "/samsung/img/img200.webp",
+        "isSoldOut": false,
+        "isNew": true
+    },
+    {
+        "id": 1091,
+        "title": "Bioderma Pigmentbio C- Concentrate Brightening Serum",
+        "brand": "BIODERMA",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "48,400 IQD",
+        "oldPrice": "57,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img201.webp",
+        "hoverImage": "/samsung/img/(201).webp",
+        "isSoldOut": false,
+        "isNew": true
+    },
+    {
+        "id": 1092,
+        "title": "Bioderma Pigmentbio Foaming Cream",
+        "brand": "BIODERMA",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "22,100 IQD",
+        "oldPrice": "26,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img202.webp",
+        "hoverImage": "/samsung/img/img202.webp",
+        "isSoldOut": false,
+        "isNew": true
+    },
+     {
+        "id": 1093,
+        "title": "Bioderma Pigmentbio Sensitive Areas",
+        "brand": "BIODERMA",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "30,100 IQD",
+        "oldPrice": "36,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img203.webp",
+        "hoverImage": "/samsung/img/(203).webp",
+        "isSoldOut": false
+    },
+      {
+        "id": 1094,
+        "title": "Bioderma Sebium Gel Moussant",
+        "brand": "BIODERMA",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "From 16,500 IQD",
+        "oldPrice": "19,500 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/204(2).webp",
+        "hoverImage": "/samsung/img/(204).webp",
+        "isSoldOut": false,
+        "hasOptions": true,
+        "variants": [
+            {
+                "id": "v1",
+                "name": "500ml",
+                "image": "/samsung/img/img204.webp",
+                "price": "27,750 IQD",
+                "variantSoldOut": true
+            },
+            {
+                "id": "v2",
+                "name": "200ml",
+               "image": "/samsung/img/204(2).webp",
+                "price": "0 IQD",
+                "variantSoldOut": true
+            }
+        ]
+
+    },
+     {
+        "id": 1095,
+        "title": "Bioderma Sebium Gel Moussant Actif",
+        "brand": "BIODERMA",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "21,500 IQD",
+        "oldPrice": "25,500 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img205.webp",
+        "hoverImage": "/samsung/img/(205).webp",
+        "isSoldOut": false,
+        "isNew": true
+    },
+     {
+        "id": 1096,
+        "title": "Bioderma Sebium H20 Micellar Water",
+        "brand": "BIODERMA",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "17,500 IQD",
+        "oldPrice": "20,500 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img206.webp",
+        "hoverImage": "/samsung/img/(206).webp",
+        "isSoldOut": false,
+        "isNew": true
+    },
+     {
+        "id": 1097,
+        "title": "Bioderma Sebium Kerato + Gel Cream",
+        "brand": "BIODERMA",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "26,300 IQD",
+        "oldPrice": "31,500 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img207.webp",
+        "hoverImage": "/samsung/img/img207.webp",
+        "isSoldOut": false,
+        "isNew": true
+    },
+     {
+        "id": 1098,
+        "title": "Bioderma Sensibio H20 Micellar Solution",
+        "brand": "BIODERMA",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "From 13,100 IQD",
+        "oldPrice": "15,500 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img209.webp",
+        "hoverImage": "/samsung/img/(209).webp",
+        "isSoldOut": false,
+        "hasOptions": true,
+        "variants": [
+            {
+                "id": "v1",
+                "sku": "3701129812105",
+                "name": "500ml",
+                "image": "/samsung/img/img209.webp",
+                "price": "21,500 IQD",
+                "variantSoldOut": true
+            },
+            {
+                "id": "v2",
+                "name": "250ml",
+               "image": "/samsung/img/(209).webp",
+                "price": "15,500 IQD",
+                "variantSoldOut": false
+            }
+        ]
+
+    },
+     {
+        "id": 1099,
+        "title": "Biorepair Active Shield Anti-Cavities",
+        "brand": "BIOREPAIR",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "8,900 IQD",
+        "oldPrice": "10,500 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img212.webp",
+        "hoverImage": "/samsung/img/img212.webp",
+        "isSoldOut": false
+    },
+    {
+        "id": 1100,
+        "title": "Biorepair Antibacterial Mouth Wash 500ML",
+        "brand": "BIOREPAIR",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "9,900 IQD",
+        "oldPrice": "11,750 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img213.webp",
+        "hoverImage": "/samsung/img/(213).webp",
+        "isSoldOut": false
+    },
+    {
+        "id": 1101,
+        "title": "Biorepair Curve Junior 6-12 Years Medium Soft Toothbrush",
+        "brand": "BIOREPAIR",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "4,250 IQD",
+        "oldPrice": "5,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/home3.webp",
+        "hoverImage": "/samsung/img/home(3).webp",
+        "isSoldOut": false
+    },
+    {
+        "id": 1102,
+        "title": "Biorepair Intensive Night Action Anti-Erosion",
+        "brand": "BIOREPAIR",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "8,500 IQD",
+        "oldPrice": "10,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img215.webp",
+        "hoverImage": "/samsung/img/(215).webp",
+        "isSoldOut": false
+    },
+    {
+        "id": 1103,
+        "title": "Biorepair Medium Soft Brush",
+        "brand": "BIOREPAIR",
+         "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "4,250 IQD",
+        "oldPrice": "5,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img216.webp",
+        "hoverImage": "/samsung/img/img216.webp",
+        "isSoldOut": false
+    },
+    {
+        "id": 1104,
+        "title": "Bioderma Sebium H20 Micellar Water",
+        "brand": "BIODERMA",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "17,250 IQD",
+        "oldPrice": "20,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img206.webp",
+        "hoverImage": "/samsung/img/(206).webp",
+        "isSoldOut": false,
+        "isNew": true
+    },
+       {
+        "id": 1105,
+        "title": "Bloomingville Nini Bowl Blue",
+        "brand": "BLOOMINGVILLE",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "17,850 IQD",
+        "oldPrice": "21,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img238.webp",
+        "hoverImage": "/samsung/img/(238).webp",
+        "isSoldOut": false
+    },
+     {
+        "id": 1106,
+        "title": "Bloomingville Phoenix Butter Box Multi Stoneware",
+        "brand": "BLOOMINGVILLE",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "45,900 IQD",
+        "oldPrice": "54,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img246.webp",
+        "hoverImage": "/samsung/img/(246).webp",
+        "isSoldOut": false
+    },
+     {
+        "id": 1107,
+        "title": "Bloomingville Riley Salt & Pepper Mill Blue Rubberwood Set Of2",
+        "brand": "BLOOMINGVILLE",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "64,000 IQD",
+        "oldPrice": "80,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img249.webp",
+        "hoverImage": "/samsung/img/(249).webp",
+        "isSoldOut": false
+    },
+     {
+        "id": 1108,
+        "title": "Brushworks Charcoal Blotting Papers",
+        "brand": "BRUSHWORKS",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "11,600 IQD",
+        "oldPrice": "13,750 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img255.webp",
+        "hoverImage": "/samsung/img/img255.webp",
+        "isSoldOut": false
+    },
+     {
+        "id": 1109,
+        "title": "Brushworks Gold Flake No Crease Clips",
+        "brand": "BRUSHWORKS",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "11,900 IQD",
+        "oldPrice": "14,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img256.webp",
+        "hoverImage": "/samsung/img/(256).webp",
+        "isSoldOut": false
+    },
+     {
+        "id": 1110,
+        "title": "Brushworks Microfibre Wrist Wash Bands",
+        "brand": "BRUSHWORKS",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "From 10,600 IQD",
+        "oldPrice": "12,500 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img258.webp",
+        "hoverImage": "/samsung/img/(258).webp",
+        "isSoldOut": false,
+        "hasOptions": true,
+        "variants": [
+            {
+                "id": "v1",
+                "sku": "5056683102994",
+                "name": "Pairs 2",
+                "image": "/samsung/img/(258).webp",
+                "price": "18,000 IQD",
+                "variantSoldOut": false
+            },
+            {
+                "id": "v2",
+                "name": "Pair 1",
+               "image": "/samsung/img/img258.webp",
+                "price": "18,000 IQD",
+                "variantSoldOut": true
+            }
+        ]
+
+    },
+        {
+        "id": 1111,
+        "title": "Brushworks Mini Pillow Puffs(MINI PUFFS)",
+        "brand": "BRUSHWORKS",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "11,050 IQD",
+        "oldPrice": "13,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img259.webp",
+        "hoverImage": "/samsung/img/(259).webp",
+        "isSoldOut": false
+    },
+         {
+        "id": 1112,
+        "title": "Burt's Bees Lip Balm Beeswax",
+        "brand": "BURTS BEES",
+         "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "6,800 IQD",
+        "oldPrice": "8,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img266.webp",
+        "hoverImage": "/samsung/img/img266.webp",
+        "isSoldOut": false
+    },
+       {
+        "id": 1113,
+        "title": "By Juccy Gooseberry AHA Jelly Cleanser",
+        "brand": "BY JUCCY",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "17,150 IQD",
+        "oldPrice": "24,500 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img280.webp",
+        "hoverImage": "/samsung/img/(280).webp",
+        "isSoldOut": false
+    },
+      {
+        "id": 1114,
+        "title": "Camille Rose Algae Renew Deep Conditioner Mask",
+        "brand": "CAMILLE ROSE",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "27,200 IQD",
+        "oldPrice": "32,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img300.webp",
+        "hoverImage": "/samsung/img/(300).webp",
+        "isSoldOut": false
+    },
+      {
+        "id": 1115,
+        "title": "Camille Rose Fresh Honey Nectar Deep Conditioning Treatment",
+        "brand": "CAMILLE ROSE",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "19,900 IQD",
+        "oldPrice": "23,500 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img302.webp",
+        "hoverImage": "/samsung/img/img302.webp",
+        "isSoldOut": false
+    },
+     {
+        "id": 1116,
+        "title": "Camille Rose Rosemary Oil Strengthening Hair + Scalp Drops",
+        "brand": "CAMILLE ROSE",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "19,500 IQD",
+        "oldPrice": "23,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/img303.webp",
+        "hoverImage": "/samsung/img/img303.webp",
+        "isSoldOut": false
+    },
+      {
+        "id": 1117,
+        "title": "Cantu Extra lift Double Row Pick",
+        "brand": "CANTU",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "9,350 IQD",
+        "oldPrice": "11,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/home4.webp",
+        "hoverImage": "/samsung/img/home(4).webp",
+        "isSoldOut": false
+    },
+      {
+        "id": 1118,
+        "title": "celimax Noni Ampoule Calming + Radiance",
+        "brand": "CELIMAX",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "18,200 IQD",
+        "oldPrice": "26,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/home5.webp",
+        "hoverImage": "/samsung/img/home5.webp",
+        "isSoldOut": false
+    },
+      {
+        "id": 1119,
+        "title": "Celimax Noni Starter Kit",
+        "brand": "CELIMAX",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "18,200 IQD",
+        "oldPrice": "26,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/home6.webp",
+        "hoverImage": "/samsung/img/home(6).webp",
+        "isSoldOut": false
+    },
+    {
+        "id": 1119,
+        "title": "Charlotte Tilbury Hollywood Flawless Filter",
+        "brand": "CHARLOTTE TILBURY",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "From 64,600 IQD",
+        "oldPrice": "76,500 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/home7.webp",
+        "hoverImage": "/samsung/img/home(7).webp",
+        "isSoldOut": false,
+        "hasOptions": true,
+        "variants": [
+            {
+                "id": "v1",
+                "name": "3 FAIR FULL SIZE",
+                "image": "/samsung/img/home7(1).webp",
+                "price": "66,300 IQD",
+                "variantSoldOut": true
+            },
+            {
+                "id": "v2",
+                "name": "4 MEDIUM OLIVE FULL SIZE",
+               "image": "/samsung/img/home7(2).webp",
+                "price": "64,600 IQD",
+                "variantSoldOut": true
+            },
+            {
+                "id": "v3",
+                "name": "4.5 MEDIUM GOLDEN BEIGE FULL SIZE",
+               "image": "/samsung/img/home7(3).webp",
+                "price": "66,300 IQD",
+                "variantSoldOut": true
+            },
+            {
+                "id": "v4",
+                "name": "5 TAN FULL SIZE",
+               "image": "/samsung/img/home7(4).webp",
+                "price": "64,600 IQD",
+                "variantSoldOut": true
+            },
+            {
+                "id": "v5",
+                "name": "5.5 TAN FULL SIZE",
+               "image": "/samsung/img/home7(4).webp",
+                "price": "64,600 IQD",
+                "variantSoldOut": false
+            }
+        ]
+    },
+    {
+        "id": 1120,
+        "title": "Clean Classic Apple Blossom EDP",
+        "brand": "CLEAN",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "From 55,250 IQD",
+        "oldPrice": "65,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/home8.webp",
+        "hoverImage": "/samsung/img/home(8).webp",
+        "isSoldOut": false,
+        "hasOptions": true,
+        "variants": [
+            {
+                "id": "v1",
+                "name": "30ml",
+                "image": "/samsung/img/home8.webp",
+                "price": "55,250 IQD",
+                "variantSoldOut": false
+            },
+            {
+                "id": "v2",
+                "name": "60ml",
+               "image": "/samsung/img/home(8).webp",
+                "price": "83,300 IQD",
+                "variantSoldOut": false
+            }
+        ]
+
+    },
+      {
+        "id": 1121,
+        "title": "Clean Classic Flower Fersh EDP",
+        "brand": "CLEAN",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "83,300 IQD",
+        "oldPrice": "98,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/home9.webp",
+        "hoverImage": "/samsung/img/home(9).webp",
+        "isSoldOut": false
+    },
+    {
+        "id": 1122,
+        "title": "Clean Classic Fresh Laundry",
+        "brand": "CLEAN",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "From 50,150 IQD",
+        "oldPrice": "59,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/home10.webp",
+        "hoverImage": "/samsung/img/home(10).webp",
+        "isSoldOut": false,
+        "hasOptions": true,
+        "variants": [
+            {
+                "id": "v1",
+                "name": "30ml",
+                "image": "/samsung/img/home10.webp",
+                "price": "50,150 IQD",
+                "variantSoldOut": true
+            },
+            {
+                "id": "v2",
+                "name": "60ml",
+               "image": "/samsung/img/home(10).webp",
+                "price": "83,300 IQD",
+                "variantSoldOut": false
+            }
+        ]
+
+    },
+     {
+        "id": 1123,
+        "title": "Clean Classic Rain Perfume EDP",
+        "brand": "CLEAN",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "56,950 IQD",
+        "oldPrice": "67,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/home11.webp",
+        "hoverImage": "/samsung/img/home(11).webp",
+        "isSoldOut": false
+    },
+     {
+        "id": 1124,
+        "title": "Clean Classic Shower Fresh EDP",
+        "brand": "CLEAN",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "72,250 IQD",
+        "oldPrice": "85,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/home12.webp",
+        "hoverImage": "/samsung/img/home(12).webp",
+        "isSoldOut": false
+    },
+        {
+        "id": 1125,
+        "title": "Clean Classic Soft Laundry EDP",
+        "brand": "CLEAN",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "From 54,400 IQD",
+        "oldPrice": "64,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/home13.webp",
+        "hoverImage": "/samsung/img/home(13).webp",
+        "isSoldOut": false,
+        "hasOptions": true,
+        "variants": [
+            {
+                "id": "v1",
+                "name": "30ml",
+                "image": "/samsung/img/home13.webp",
+                "price": "54,400 IQD",
+                "variantSoldOut": true
+            },
+            {
+                "id": "v2",
+                "name": "60ml",
+               "image": "/samsung/img/home(13).webp",
+                "price": "80,750 IQD",
+                "variantSoldOut": false
+            }
+        ]
+    },
+     {
+        "id": 1126,
+        "title": "Clean Classic Spring Breeze EDP",
+        "brand": "CLEAN",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "55,038 IQD",
+        "oldPrice": "64,750 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/home14.webp",
+        "hoverImage": "/samsung/img/home(14).webp",
+        "isSoldOut": false
+    },
+        {
+        "id": 1127,
+        "title": "Clean Reserve Citron Fig",
+        "brand": "CLEAN",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "From 62,000 IQD",
+        "oldPrice": "74,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/home15.webp",
+        "hoverImage": "/samsung/img/home(15).webp",
+        "isSoldOut": false,
+        "hasOptions": true,
+        "variants": [
+            {
+                "id": "v1",
+                "name": "100ml",
+                "image": "/samsung/img/home(15).webp",
+                "price": "129,200 IQD",
+                "variantSoldOut": false
+            },
+            {
+                "id": "v2",
+                "name": "30ml",
+               "image": "/samsung/img/home15.webp",
+                "price": "62,900 IQD",
+                "variantSoldOut": true
+            }
+        ]
+    },
+        {
+        "id": 1128,
+        "title": "Clean Reserve H2EAU COLLECTION Golden Citrus EDP",
+        "brand": "CLEAN",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "From 58,650 IQD",
+        "oldPrice": "69,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/home16.webp",
+        "hoverImage": "/samsung/img/home(16).webp",
+        "isSoldOut": false,
+        "hasOptions": true,
+        "variants": [
+            {
+                "id": "v1",
+                "name": "50ml",
+                "image": "/samsung/img/home(16).webp",
+                "price": "90,100 IQD",
+                "variantSoldOut": false
+            },
+            {
+                "id": "v2",
+                "name": "30ml",
+               "image": "/samsung/img/home16.webp",
+                "price": "58,600 IQD",
+                "variantSoldOut": false
+            }
+        ]
+    },
+        {
+        "id": 1129,
+        "title": "Clean Reserve H2EAU COLLECTION Musk Noir EDP",
+        "brand": "CLEAN",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "From 90,100 IQD",
+        "oldPrice": "106,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/home17.webp",
+        "hoverImage": "/samsung/img/home(17).webp",
+        "isSoldOut": false,
+        "hasOptions": true,
+        "variants": [
+            {
+                "id": "v1",
+                "name": "50ml",
+                "image": "/samsung/img/home17.webp",
+                "price": "90,100 IQD",
+                "variantSoldOut": false
+            },
+            {
+                "id": "v2",
+                "name": "100ml",
+               "image": "/samsung/img/home(17).webp",
+                "price": "124,100 IQD",
+                "variantSoldOut": false
+            }
+        ]
+    },
+        {
+        "id": 1130,
+        "title": "Clean Reserve H2EAU Collection Water Lotus",
+        "brand": "CLEAN",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "From 58,650 IQD",
+        "oldPrice": "69,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/home18.webp",
+        "hoverImage": "/samsung/img/home(18).webp",
+        "isSoldOut": false,
+        "hasOptions": true,
+        "variants": [
+            {
+                "id": "v1",
+                "name": "30ml",
+                "image": "/samsung/img/home18.webp",
+                "price": "58,650 IQD",
+                "variantSoldOut": true
+            },
+            {
+                "id": "v2",
+                "name": "100ml",
+               "image": "/samsung/img/home(18).webp",
+                "price": "129,200 IQD",
+                "variantSoldOut": false
+            }
+        ]
+    },
+     {
+        "id": 1131,
+        "title": "Clean Reserve Lush Fleur EDP",
+        "brand": "CLEAN",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "84,150 IQD",
+        "oldPrice": "99,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/home19.webp",
+        "hoverImage": "/samsung/img/home(19).webp",
+        "isSoldOut": false
+    },
+     {
+        "id": 1132,
+        "title": "Color Wow Color Control Blue Toning + Styling Foam",
+        "brand": "COLOR WOW",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "34,850 IQD",
+        "oldPrice": "41,000 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/home20.webp",
+        "hoverImage": "/samsung/img/home20.webp",
+        "isSoldOut": false
+    },
+     {
+        "id": 1133,
+        "title": "COSRX Advanced Snail 96 Mucin Power Essence",
+        "brand": "COSRX",
+        "showRibbon": true,
+        "discountText": "SALE 25%",
+        "price": "16,575 IQD",
+        "oldPrice": "19,500 IQD",
+        "isOnSale": true,
+        "image": "/samsung/img/home21.webp",
+        "hoverImage": "/samsung/img/home(21).webp",
+        "isSoldOut": false
+    }
+
+
+
+]

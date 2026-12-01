@@ -1,0 +1,1404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout-Self.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        *{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+        body{
+            background-color: #fff;
+            color: #333;
+            
+        }
+        .checkout-container{
+            display: flex;
+            flex-wrap: wrap;
+            width: 100%;
+            background-color: #ffffff;
+            align-items: flex-start;
+        }
+        .left-side{
+            flex: 1.2;
+            padding: 30px 50px 50px 8%;
+            border-right: 1px solid#d0c7c7;
+        }
+        .right-side{
+            flex: 1;
+            padding: 30px 8% 50px 50px;
+            background-color: #f4f4f4;
+            position: sticky;
+            height: 100vh;
+            top: 0;
+            overflow-y: auto;
+        }
+        .main-header-logo{
+            font-size: 32px;
+            font-weight: 400;
+            letter-spacing: 1.5px;
+            text-align: center;
+            padding: 22px 0;
+            background-color: #ffffff;
+            border-bottom: 1px solid#e0e0e0;
+            margin-bottom: 1px;
+            width: 100%;
+        }
+        .section-title{
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 12px;
+            margin-top: 20px;
+        }
+        .form-group{
+            margin-bottom: 15px;
+        }
+        .form-group.row{
+            display: flex;
+            gap: 10px;
+        }
+        .form-control{
+            width: 100%;
+            padding: 12px 14px;
+            border: 1px solid #d9d9d9;
+            border-radius: 6px;
+            font-size: 13px;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+        .form-control:focus{
+            border-color: #000;
+        }
+       .shipping-tabs-container{
+        display: flex;
+        gap: 10px;
+        margin-bottom: 18px;
+       }
+       .delivery-tab{
+        flex: 1;
+        border: 1px solid#d9d9d9;
+        border-radius: 8px;
+        padding: 14px 10px;
+        cursor: pointer;
+        text-align: center;
+        background-color: #fbfbfb;
+        transition: all 0.2s ease;
+       }
+       .delivery-tab.active-tab{
+        border: 2px solid#000000;
+        background-color: #ffffff;
+       }
+       .delivery-tab i{
+        font-size: 20px;
+        margin-bottom: 6px;
+        color: #333;
+       }
+       .delivery-tab-title{
+        font-weight: 600;
+        font-size: 14px;
+       }
+       .delivery-tab-desc{
+        font-size: 11px;
+        color: #666;
+        margin-top: 4px;
+       }
+        .shipping-methods{
+            border: 1px solid#d9d9d9;
+            border-radius: 8px;
+            background: #fff;
+            margin-bottom: 20px;
+        }
+        .shipping-option{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 15px;
+            border-bottom: 1px solid#d9d9d9;
+            cursor: pointer;
+            font-size: 13px;
+        }
+        .shipping-option:last-child{
+            border-bottom: none;
+        }
+       .shipping-option input{
+        margin-right: 8px;
+       }
+       .pickup-info-box{
+        border: 1px solid#e0e0e0;
+        border-radius: 8px;
+        padding: 16px;
+        background: #fafafa;
+        margin-bottom: 20px;
+       }
+      .pay-btn{
+            width: 100%;
+            padding: 16px;
+            background-color: #000;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        .pay-btn:hover{
+            background-color: #222222;
+        }
+        .product-summary{
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+        .product-img-wrapper{
+            position: relative;
+            width: 100px;
+            height: 100px;
+            border: 1px solid#e0e0e0;
+            border-radius: 8px;
+            background: #fff;
+        }
+        .product-img-wrapper img{
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            border-radius: 8px;
+            padding: 2px;
+        }
+        .product-badge{
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background: #666;
+            color: #fff;
+            border-radius: 50%;
+            width: 20px;
+            height: 20px;
+            font-size: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 2;
+        }
+        .discount-box{
+            display: flex;
+            gap: 10px;
+            margin-bottom: 25px;
+        }
+        .discount-btn{
+            padding: 0 18px;
+            background: #d9d9d9;
+            border: none;
+            border-radius: 6px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .summary-row{
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            font-size: 14px;
+            color: #555;
+        }
+        .summary-row.total{
+            font-size: 18px;
+            font-weight: bold;
+            color: #000;
+            border-top: 1px solid#e1e1e1;
+            padding-top: 15px;
+            margin-top: 15px;
+        }
+        .signin-link{
+            font-size: 13px;
+            color: #2c6ecb;
+            text-decoration: underline;
+            cursor: pointer;
+            font-weight: 500;
+        }
+        .signin-link:hover{
+            color: #000000;
+        }
+        .contact-header{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 20px;
+            margin-bottom: 12px;
+        }
+        .payment-options-container{
+            border: 1px solid#d9d9d9;
+            border-radius: 8px;
+            overflow: hidden;
+            margin-bottom: 20px;
+            background: #ffffff;
+        }
+        .payment-option-block{
+            border-bottom: 1px solid#e6e6e6;
+        }
+        .payment-option-block:last-child{
+            border-bottom: none;
+        }
+        .payment-option-header{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 14px 16px;
+            cursor: pointer;
+            background-color: #ffffff;
+            font-size: 13px;
+            font-weight: 500;
+        }
+        .payment-option-block.active-payment .payment-option-header{
+            background-color: #f7f7f7;
+        }
+        .payment-radio-title{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .card-icons{
+            display: flex;
+            gap: 6px;
+            align-items: center;
+        }
+        .card-badge{
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .payment-details-box{
+            background-color: #f0f0f0;
+            padding: 18px 20px;
+            font-size: 12px;
+            color: #444;
+            text-align: center;
+            border-top: 1px solid#e0e0e0;
+        }
+        .footer-policy-links{
+            display: flex;
+            gap: 15px;
+            margin-top: 25px;
+            font-size: 13px;
+        }
+        .footer-policy-links span{
+            color: #555;
+            text-decoration: underline;
+            cursor: pointer;
+            transition: color 0.2s;
+        }
+        .footer-policy-links span:hover{
+            color: #000;
+        }
+        .policy-modal{
+            display: none;
+            position: fixed;
+            z-index: 999999;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.4);
+            backdrop-filter: blur(2px);
+            justify-content: center;
+            align-items: center;
+        }
+        .policy-modal-content{
+            background-color: #ffffff;
+            padding: 24px 28px;
+            border-radius: 14px;
+            width: 90%;
+            max-width: 520px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            animation: fedeInModal 0.25s ease-out;
+        }
+        @keyframes fedeInModal{
+            from{opacity: 0; transform: scale(0.95);}
+            to{opacity: 1; transform: scale(1);}
+        }
+        .policy-modal-header{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 16px;
+        }
+        .policy-modal-header h3{
+            margin: 0;
+            font-size: 18px;
+            font-weight: 600;
+        }
+        .close-btn{
+            font-size: 22px;
+            font-weight: bold;
+            color: #888;
+            cursor: pointer;
+            line-height: 1;
+        }
+        .close-btn:hover{
+            color: #000;
+        }
+        .policy-modal-body{
+            font-size: 13px;
+            line-height: 1.6;
+            color: #333;
+        }
+        .policy-modal-body p{
+            margin-bottom: 10px;
+        }
+        .modal-scrollable{
+            max-height: 65vh;
+            overflow-y: auto;
+            padding-right: 12px;
+            font-size: 13px;
+            color: #333;
+            line-height: 1.6;
+        }
+        .modal-scrollable::-webkit-scrollbar{
+            width: 6px;
+        }
+        .modal-scrollable::-webkit-scrollbar-track{
+            background: #f1f1f1;
+            border-radius: 4px;
+        }
+        .modal-scrollable::-webkit-scrollbar-thumb{
+            background: #aaa;
+            border-radius: 4px;
+        }
+        .modal-scrollable::-webkit-scrollbar-thumb:hover{
+            background: #777;
+        }
+        .lats-updated{
+          font-size: 12px;
+          color: #777;
+          margin-bottom: 20px;
+        }
+        .policy-modal-body h4{
+             font-size: 14px;
+             font-weight: 600;
+             color: #111;
+             margin: 18px 0 8px 0;
+        }
+        .policy-modal-body p{
+            margin-bottom: 14px;
+            color: #444;
+        }
+        .policy-modal-body ul{
+            padding-left: 18px;
+            margin-bottom: 14px;
+        }
+        .policy-modal-body li{
+            margin-bottom: 8px;
+            color: #444;
+        }
+        .policy-table-wrapper{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+        background: #fafafa;
+        border: 1px solid#110f0f;
+        border-radius: 10px;
+        padding: 16px;
+        margin-top: 14px;
+        }
+        .policy-table h4{
+        font-size: 13px;
+        font-weight: 600;
+        color: #222;
+        margin-bottom: 10px;
+        }
+        .policy-table ul{
+            padding-left: 14px;
+            margin-bottom: 0;
+        }
+        .policy-table li{
+        font-size: 12px;
+        color: #555;
+        margin-bottom: 8px;
+        }
+        .spinner{
+            width: 14px;
+            height: 14px;
+            border: 2px solid#fff;
+            border-top: 2px solid transparent;
+            border-radius: 50%;
+            animation: spin 0.6s linear infinite;
+            margin: 0 auto;
+        }
+        @keyframes spin{
+            0%{transform: rotate(0deg);}
+            100%{transform: rotate(360deg);}
+        }
+       
+
+
+
+
+        @media(min-width: 100px) and (max-width: 850px){
+            body{
+                margin: 0;
+                padding: 0;
+                background-color: #fff;
+            }
+            .checkout-container{
+                display: flex;
+                flex-direction: column-reverse;
+                width: 100%;
+                max-width: 100%;
+                padding: 10px 15px;
+                box-sizing: border-box;
+            }
+            .left-side{
+                width: 100%;
+                padding: 0;
+            }
+            .right-side{
+                width: 100%;
+                height: 90%;
+                background-color: #fafafa;
+                border-bottom: 1px solid#e1e1e1;
+                padding: 10px 0;
+                margin-bottom: 20px;
+            }
+            .form-group .form-group.row, input[type="text"], input[type="email"], input[type="tel"]{
+                width: 100%;
+                box-sizing: border-box;
+            }
+            .shipping-methods, .payment-options-container{
+                width: 100%;
+            }
+            .pay, #final-pay-btn{
+                width: 100%;
+                padding: 16px;
+                font-size: 16px;
+                background-color: #000;
+                color: #fff;
+                border-radius: 8px;
+                border: none;
+                cursor: pointer;
+            }
+           
+
+        }
+       
+    </style>
+</head>
+<body>
+    <div class="main-header-logo">Self.</div>
+    <div class="checkout-container">
+        <div class="left-side">
+            <div class="contact-header">
+            <div class="section-title" style="margin: 0;">Contact</div>
+            <a href="/signin.html" class="signin-link">Sign in</a>
+            </div>
+
+
+
+
+            <div class="form-group" style="position: relative;">
+                <div id="emailStep" style="position: relative; display: block;">
+                    <input type="text" id="contact-input" class="form-control" placeholder="Email or phone number" oninput="handleEmailInput()" autocomplete="off"
+                     style="padding-right: 45px;"`>
+                    <button type="button" id="submitBtn" onclick="handleEmailSubmit()"
+                     style="display: none; position: absolute; right: 10px; top: 50%; transform: translateY(-50%); background: #000; 
+                     color: #fff; border: none; border-radius: 4px; padding: 2px 16px; cursor: pointer; font-size: 14px;">Sand</button>
+                    <i id="menuDots" onclick="toggleLogoutMenu()" class="fa-solid fa-ellipsis-vertical" style="display: none; position: absolute; 
+                    right: 15px; top: 50%; transform: translateY(-50%); cursor: pointer; font-size: 16px; color: #555;"></i>
+                    <div id="logoutDropdown" style="display: none; position: absolute; right: 10px; top: 100%; background: #fff;
+                     border: 1px solid#ddd; border-radius: 4px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); z-index: 10; padding: 8px 12px; 
+                     cursor: pointer; font-size: 13px; color: red;" onclick="logoutEmail()">
+                        Log out خروج
+                    </div>
+                </div>
+                <div id="otpStep" style="display: none; text-align: center; margin-top: 10px;">
+                    <p style="font-size: 13px; color: #333; margin-bottom: 8px;">Please enter the verification code:<span id="displayEmail" style="font-weight: bold; color: #000;"></span></p>
+                    <div id="otpContainer" style="display: flex; gap: 8px; justify-content: center;" class="">
+                        <input type="text" maxlength="1" class="otp-box" oninput="moveOtpFocus(this)" onkeydown="handleOtpKeyDown(event, this)" style="width: 40px; height: 40px; text-align: center; font-size: 18px; border: 1px solid#ccc; border-radius: 4px;">
+                        <input type="text" maxlength="1" class="otp-box" oninput="moveOtpFocus(this)" onkeydown="handleOtpKeyDown(event, this)" style="width: 40px; height: 40px; text-align: center; font-size: 18px; border: 1px solid#ccc; border-radius: 4px;">
+                        <input type="text" maxlength="1" class="otp-box" oninput="moveOtpFocus(this)" onkeydown="handleOtpKeyDown(event, this)" style="width: 40px; height: 40px; text-align: center; font-size: 18px; border: 1px solid#ccc; border-radius: 4px;">
+                        <input type="text" maxlength="1" class="otp-box" oninput="moveOtpFocus(this)" onkeydown="handleOtpKeyDown(event, this)" style="width: 40px; height: 40px; text-align: center; font-size: 18px; border: 1px solid#ccc; border-radius: 4px;">
+                        <input type="text" maxlength="1" class="otp-box" oninput="moveOtpFocus(this)" onkeydown="handleOtpKeyDown(event, this)" style="width: 40px; height: 40px; text-align: center; font-size: 18px; border: 1px solid#ccc; border-radius: 4px;">
+                        <input type="text" maxlength="1" class="otp-box" oninput="moveOtpFocus(this)" onkeydown="handleOtpKeyDown(event, this)" style="width: 40px; height: 40px; text-align: center; font-size: 18px; border: 1px solid#ccc; border-radius: 4px;">
+                    </div>
+                    <p id="otpErrorText" style="color: red; font-size: 12px; display: none; margin-top: 5px;">The code is incorrect</p>
+                </div>
+            </div>
+
+
+
+
+
+
+            <div class="section-title">Delivery/توصيل</div>
+            <div class="shipping-tabs-container">
+            <div id="ship-tab" onclick="switchDeliveryMode('ship')" class="delivery-tab active-tab">
+                <i class="fa-solid fa-box-archive"></i>
+                <div class="delivery-tab-title">Ship توصيل</div>
+            </div>
+
+            <div id="pickup-tab" onclick="switchDeliveryMode('pickup')" class="delivery-tab">
+                <i class="fa-solid fa-store"></i>
+                <div class="delivery-tab-title">أستلام الطلب من المكتب</div>
+                <div class="delivery-tab-desc">(يجب ترك رقم الهاتف)</div>
+            </div>
+            </div>
+            <div id="ship-content-box">
+                <div style="font-size: 12px; color: #666; margin-bottom: 12px;">This will also be used as your billing address for this order.</div>
+                     <div class="shipping-methods">
+                <label class="shipping-option">
+                    <div><input type="radio" name="city" value="4000" checked onclick="updateShipping(4000, 'Baghdad')">Baghdad بغداد</div>
+                    <div>IQD 4,000</div>
+                </label>
+                <label class="shipping-option">
+                    <div><input type="radio" name="city" value="4000" checked onclick="updateShipping(5500, 'Al-Anbar')">Al-Anbar الأنبار</div>
+                    <div>IQD 5,500</div>
+                </label>
+                <label class="shipping-option">
+                    <div><input type="radio" name="city" value="4000" checked onclick="updateShipping(5500, 'Babil')">Babil بابل</div>
+                    <div>IQD 5,500</div>
+                </label>
+                <label class="shipping-option">
+                    <div><input type="radio" name="city" value="4000" checked onclick="updateShipping(5500, 'Basra')">Basra البصرة</div>
+                    <div>IQD 5,500</div>
+                </label>
+                <label class="shipping-option">
+                    <div><input type="radio" name="city" value="4000" checked onclick="updateShipping(5500, 'DhiQar')">Dhi Qar ذي قار</div>
+                    <div>IQD 5,500</div>
+                </label>
+                <label class="shipping-option">
+                    <div><input type="radio" name="city" value="4000" checked onclick="updateShipping(5500, 'Diwanya')">Diwanya ديوانية</div>
+                    <div>IQD 5,500</div>
+                </label>
+                <label class="shipping-option">
+                    <div><input type="radio" name="city" value="4000" checked onclick="updateShipping(5500, 'Diyala')">Diyala ديالى</div>
+                    <div>IQD 5,500</div>
+                </label>
+                <label class="shipping-option">
+                    <div><input type="radio" name="city" value="4000" checked onclick="updateShipping(5500, 'Duhok')">Duhok دهوك</div>
+                    <div>IQD 5,500</div>
+                </label>
+                <label class="shipping-option">
+                    <div><input type="radio" name="city" value="4000" checked onclick="updateShipping(5500, 'Erbil')">Erbil أربيل</div>
+                    <div>IQD 5,500</div>
+                </label>
+                <label class="shipping-option">
+                    <div><input type="radio" name="city" value="4000" checked onclick="updateShipping(5500, 'Karbala')">Karbala كربلاء</div>
+                    <div>IQD 5,500</div>
+                </label>
+                <label class="shipping-option">
+                    <div><input type="radio" name="city" value="4000" checked onclick="updateShipping(5500, 'Kirkuk')">Kirkuk كركوك</div>
+                    <div>IQD 5,500</div>
+                </label>
+                <label class="shipping-option">
+                    <div><input type="radio" name="city" value="4000" checked onclick="updateShipping(5500, 'Maysan')">Maysan ميسان</div>
+                    <div>IQD 5,500</div>
+                </label>
+                <label class="shipping-option">
+                    <div><input type="radio" name="city" value="4000" checked onclick="updateShipping(5500, 'Muthanna')">Muthanna المثنى</div>
+                    <div>IQD 5,500</div>
+                </label>
+                <label class="shipping-option">
+                    <div><input type="radio" name="city" value="4000" checked onclick="updateShipping(5500, 'Najaf')">Najaf النجف</div>
+                    <div>IQD 5,500</div>
+                </label>
+                <label class="shipping-option">
+                    <div><input type="radio" name="city" value="4000" checked onclick="updateShipping(5500, 'Nineveh')">Nineveh نينوى</div>
+                    <div>IQD 5,500</div>
+                </label>
+                <label class="shipping-option">
+                    <div><input type="radio" name="city" value="4000" checked onclick="updateShipping(5500, 'SalahAlDin')">Salah al-Din صلاح الدين</div>
+                    <div>IQD 5,500</div>
+                </label>
+                <label class="shipping-option">
+                    <div><input type="radio" name="city" value="4000" checked onclick="updateShipping(5500, 'Sulaymaniyah')">Sulaymaniyah السليمانية</div>
+                    <div>IQD 5,500</div>
+                </label>
+                <label class="shipping-option">
+                    <div><input type="radio" name="city" value="4000" checked onclick="updateShipping(5500, 'Wasit')">Wasit واسط</div>
+                    <div>IQD 5,500</div>
+                </label>
+            </div>
+            </div>
+
+            <div id="pickup-content-box" style="display: none;">
+                <div class="pickup-info-box">
+                    <div style="font-size: 13px; color: #555; margin-bottom: 6px;">
+                        <i class="fa-solid fa-location-dot" style="color: #000; margin-right: 5px;"></i>
+                        There is 1 location with your item
+                    </div>
+                    <div style="font-weight: bold; font-size: 14px; display: flex; justify-content: space-between; align-items: center; margin-top: 8px;">
+                        <span>Baghdad, Iraq<br><span style="font-weight: normal; font-size: 12px; color: #777;">Mansour Street, Baghdad</span></span>
+                        <span style="color: #000; font-weight: bold;">FREE</span>
+                    </div>
+                    <div style="font-size: 12px; color: #666; margin-top: 10px;">
+                        <i class="fa-regular fa-clock"></i> Pick time is 9am to 3pm from Saturday till Yhursday.
+                    </div>
+                </div>
+            </div>
+            <div class="section-title">Shipping Address</div>
+            <div class="form-group row">
+                <input type="text" class="form-control" placeholder="Name الاسم" autocomplete="off">
+                <input type="text" class="form-control" placeholder="Instagram username">
+            </div>
+            <div class="form-group">
+                <input type="text" class="form-control" placeholder="Address العنوان">
+            </div>
+            <div class="form-group row">
+                <input type="text" class="form-control" placeholder="City المدينه" autocomplete="off">
+                <input type="text" class="form-control" placeholder="Phone رقم الهاتف" autocomplete="off">
+            </div>
+            <div class="section-title">Payment</div>
+            <div style="font-size: 12px; color: #666; margin-bottom: 12px;">
+                Your payment method’s billing address must match the shipping address. All transactions are secure and encrypted.
+            </div>
+            <div class="payment-options-container">
+                <div class="payment-option-block active-payment" id="card-block">
+                    <label class="payment-option-header" onclick="switchPaymentMethod('card')">
+                        <div class="payment-radio-title">
+                            <input type="radio" name="payment_method" id="pay-card" checked>
+                            <span>Credit Card Payments powered by PayTabs</span>
+                        </div>
+                        <div class="card-icons">
+                            <img src="/samsung/img/VISA.svg" class="card-badge">
+                            <img src="/samsung/img/Bgg.svg" class="card-badge">
+                        </div>
+                    </label>
+                    <div class="payment-details-box" id="card-details">
+                        You'll be redirected to Credit Card Payments powered by PayTabs to complete your purchase
+                    </div>
+                </div>
+                <div class="payment-option-block" id="cod-block">
+                    <label class="payment-option-header" onclick="switchPaymentMethod('cod')">
+                        <div class="payment-radio-title">
+                            <input type="radio" name="payment_method"- id="pay-cod">
+                            <span>Cash on Delivery (COD) كاش عند الاستلام</span>
+                        </div>
+                    </label>
+                    <div class="payment-details-box" id="cod-details" style="display: none;">
+                        Please prepare cash for our courier
+                    </div>
+                </div>
+            </div>
+            <button id="final-pay-btn" class="pay-btn" onclick="completeOrder()">Pay now</button>
+             <div class="footer-policy-links">
+                <span onclick="openModal('refundModal')">Refund policy.</span>
+                <span onclick="openModal('shippingModal')">Shipping</span>
+                <span onclick="openModal('privacyModal')">Privacy policy.</span>
+                <span onclick="openModal('contactModal')">Contact</span>
+        </div>
+        </div>
+
+
+        <div class="right-side">
+            <div class="product-summary">
+                <div class="product-img-wrapper">
+                        <img id="checkout-img" src="" alt="Product">
+                        <span id="checkout-qty-badge" class="product-badge">1</span>
+                    </div>
+                <div style="flex: 1;">
+                <h4 id="checkout-title" style="font-size: 15px; font-weight: 600;">Product Name</h4>
+                <span id="checkout-size" style="font-size: 13px; color: #777;"></span>
+            </div>
+            <div id="checkout-product-price" style="font-weight: 600; font-size: 15px;">IQD 0</div>
+        </div>
+
+
+
+    <div class="discount-box">
+        <input type="text" id="discount-input" class="form-control" placeholder="Discount code or gift card">
+        <button class="discount-btn" onclick="applyDiscount()">Apply</button>
+    </div>
+    <div id="discount-msg" style="font-size: 12px; margin-bottom: 15px;"></div>
+    <div class="summary-row">
+        <span>Subtotal السعر</span>
+        <span id="subtotal-amount">IQD 0</span>
+    </div>
+    <div id="pickup-status-row" class="summary-row" style="display: none; font-size: 12px; color: #666;">
+        <span>Pickup in store</span>
+        <span>Pickup in store</span>
+    </div>
+    <div class="summary-row" id="discount-row" style="display: none; color: green;">
+        <span>Discount الخصم</span>
+        <span id="discount-amount">-IQD 0</span>
+    </div>
+    <div class="summary-row">
+        <span>Shipping سعر التوصيل</span>
+        <span id="shipping-amount">IQD 4,000</span>
+    </div>
+    <div class="summary-row total">
+        <span>Totla السعر الكلي</span>
+        <span id="total-amount">IQD 0</span>
+    </div>
+    </div>
+    </div>
+     <div id="contactModal" class="policy-modal">
+            <div class="policy-modal-content">
+                <div class="policy-modal-header">
+                    <h3>Contact</h3>
+                    <span class="close-btn" onclick="closeModal('contactModal')">&times;</span>
+                </div>
+                <div class="policy-modal-body">
+                    <p><strong>Instagram:</strong>@skincarebyself</p>
+                    <p><strong>Whatsapp:</strong>+9647838658515</p>
+                    <p><strong>Email:</strong> self@skincarebyself.com</p>
+                </div>
+            </div>
+        </div>
+        <div id="shippingModal" class="policy-modal">
+            <div class="policy-modal-content">
+                <div class="policy-modal-header">
+                    <h3>Skipping</h3>
+                  ]  <span class="close-btn" onclick="closeModal('shippingModal')">&times;</span>
+                </div>
+                <div class="policy-modal-body" style="text-align: right; direction: rtl;">
+                    <p>الشحن داخل بغداد يستغرق من ١ إلى ٢ يوم عمل ويكلف ٤ الف دينار عراقي. الشحن إلى المحافظات الأخرى يستغرق من ٢ إلى ٣ أيام عمل ويكلف ٦ الف دينار عراقي</p>
+                    <p>مكان الاستلام هو مول المنصور. يرجى الاتصال بنا قبل الوصول.</p>
+                    <p>إذا كان طلبك يُشحن إلى عنوان غير صحيح، يرجى الاتصال بنا عبر حسابنا على إنستغرام (@skincarebyself)</p>
+                    <hr style="margin: 15px 0; border: 0; border-top: 1px solid#eee;">
+                    <div style="text-align: left; direction: ltr;">
+                        <p>Shipping inside of Baghdad takes 1 to 2 business days and costs 4,000 IQD. Shipping to other provinces takes 2 to 3 business days and costs 6,000 IQD.</p>
+                        <p>Pick up location is Mansour Mall. Please contact us before arriving.</p>
+                        <p>If your order is shipping to an incorrect address, please contact us via our instagram account<a href="https://www.instagram.com/skincarebyself" target="_blank">(@skincarebyself)</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="refundModal" class="policy-modal">
+            <div class="policy-modal-content">
+                <div class="policy-modal-header">
+                    <h3>Refund policy</h3>
+                    <span class="close-btn" onclick="closeModal('refundModal')">&times;</span>
+                </div>
+                <div class="policy-modal-body" style="text-align: right; direction: rtl;">
+                    <p>لاسباب صحية لا يمكننا إرجاع أو استبدال أي منتج</p>
+                    <p>إذا استلمتِ منتجاً مختلفاً عن الذي طلبته، نعتذر عن ذلك! يرجى الاتصال بنا عبر حسابنا على إنستغرام وسنقوم بتبديل المنتج بالذي طلبته فقط في حال عدم فتح المنتج</p>
+                    <hr style="margin: 15px 0; border: 0; border-top: 1px solid#eee;">
+                    <div style="text-align: left; direction: ltr;">
+                        <p>Due to hygienic reasons we can not return or exchange any product.</p>
+                        <p>If you received a product different from the one that you ordered, sorry about that! Please contact us via our instagram account<a href="#">(@skincarebyself)</a> and we will exchange the product with the one you ordered only if the item has not been opened.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="privacyModal" class="policy-modal">
+            <div class="policy-modal-content">
+                <div class="policy-modal-header">
+                    <h3>Privacy policy</h3>
+                    <span class="close-btn" onclick="closeModal('privacyModal')">&times;</span>
+                </div>
+                <div class="policy-modal-body modal-scrollable">
+                    <p class="lats-updated">Last updated: July 8, 2026</p>
+                    <p>This Privacy Policy describes how self. (the "Site", "we", "us", or "our") collects, uses, and discloses your personal information when you visit, use our services, or make a purchase from skincarebyself.com (the "Site") or otherwise communicate with us regarding the Site (collectively, the "Services"). For purposes of this Privacy Policy, "you" and "your" means you as the user of the Services, whether you are a customer, website visitor, or another individual whose information we have collected pursuant to this Privacy Policy.</p>
+                    <p>Please read this Privacy Policy carefully. By using and accessing any of the Services, you agree to the collection, use, and disclosure of your information as described in this Privacy Policy. If you do not agree to this Privacy Policy, please do not use or access any of the Services.</p>
+                    <h4>Changes to This Privacy Policy</h4>
+                    <p>We may update this Privacy Policy from time to time, including to reflect changes to our practices or for other operational, legal, or regulatory reasons. We will post the revised Privacy Policy on the Site, update the "Last updated" date and take any other steps required by applicable law.</p>
+                    <h4>How We Collect and Use Your Personal Information</h4>
+                    <p>To provide the Services, we collect personal information about you from a variety of sources, as set out below. The information that we collect and use varies depending on how you interact with us.</p>
+                    <p>In addition to the specific uses set out below, we may use information we collect about you to communicate with you, provide or improve or improve the Services, comply with any applicable legal obligations, enforce any applicable terms of service, and to protect or defend the Services, our rights, and the rights of our users or others.</p>
+                    <h4>What Personal Information We Collect</h4>
+                    <p>The types of personal information we obtain about you depends on how you interact with our Site and use our Services. When we use the term "personal information", we are referring to information that identifies, relates to, describes or can be associated with you. The following sections describe the categories and specific types of personal information we collect.</p>
+                    <h4>Information We Collect Directly from You</h4>
+                    <p>Information that you directly submit to us through our Services may include:</p>
+                    <ul>
+                        <li>Contact details including your name, address, phone number, and email.</li>
+                        <li>Order information including your name, billing address, shipping address, payment confirmation, email address, and phone number.</li>
+                        <li>Account information including your username, password, security questions and other information used for account security purposes.</li>
+                        <li>Shopping information including the items you view, put in your cart, saved into your account like loyalty points, reviews, referrals or gift cards, or purchases.
+                        <ul>
+                            <li>Loyalty points/product reviews/referrals/gift cards saved</li>
+                        </ul>
+                        </li>
+                        <li>Customer support information including the information you choose to include in communications with us, for example, when sending a message through the Services.</li>
+                    </ul>
+                    <p>Some features of the Services may require you to directly provide us with certain information about yourself. You may elect not to provide this information, but doing so may prevent you from using or accessing these features.</p>
+                    <h4>Information We Collect about Your Usage</h4>
+                    <p>We may also automatically collect certain information about your interaction with the Services ("Usage Data"). To do this, we may use cookies, pixels and similar technologies ("Cookies"). Usage Data may include information about how you access and use our Site and your account, including device information, browser information, information about your network connection, your IP address and other information regarding your interaction with the Services.</p>
+                    <h4>Information We Obtain from Third Parties</h4>
+                    <p>Finally, we may obtain information about you from third parties, including from vendors and service providers who may collect information on our behalf, such as:</p>
+                    <ul>
+                        <li>Companies who support our Site and Services, such as Shopify.</li>
+                        <li>Our payment processors, who collect payment information (e.g., bank account, credit or debit card information, billing address) to process your payment in order to fulfill your orders and provide you with products or services you have requested, in order to perform our contract with you.</li>
+                        <li>When you visit our Site, open or click on emails we send you, or interact with our Services or advertisements, we, or third parties we work with, may automatically collect certain information using online tracking technologies such as pixels, web beacons, software developer kits, third-party libraries, and cookies.</li>
+                    </ul>
+                    <p>Any information we obtain from third parties will be treated in accordance with this Privacy Policy. Also see the section below, Third Party Websites and Links.</p>
+                    <h4>How We Use Your Personal Information</h4>
+                    <ul>
+                        <li>Providing Products and Services. We use your personal information to provide you with the Services in order to perform our contract with you, including to process your payments, fulfill your orders, to send notifications to you related to your account, purchases, returns, exchanges or other transactions, to create, maintain and otherwise manage your account, to arrange for shipping, facilitate any returns and exchanges and other features and functionalities related to your account.</li>
+                        <li>Marketing and Advertising. We may use your personal information for marketing and promotional purposes, such as to send marketing, advertising and promotional communications by email, text message or postal mail, and to show you advertisements for products or services. This may include using your personal information to better tailor the Services and advertising on our Site and other websites.</li>
+                        <li>Security and Fraud Prevention. We use your personal information to detect, investigate or take action regarding possible fraudulent, illegal or malicious activity. If you choose to use the Services and register an account, you are responsible for keeping your account credentials safe. We highly recommend that you do not share your username, password, or other access details with anyone else. If you believe your account has been compromised, please contact us immediately..</li>
+                        <li>Communicating with You and Service Improvement. We use your personal information to provide you with customer support and improve our Services. This is in our legitimate interests in order to be responsive to you, to provide effective services to you, and to maintain our business relationship with you</li>
+                    </ul>
+                    <h4>Cookies</h4>
+                    <p>Like many websites, we use Cookies on our Site. For specific information about the Cookies that we use related to powering our store with Shopify, see <a href="https://www.shopify.com/legal/cookies">https://www.shopify.com/legal/cookies</a> We use Cookies to power and improve our Site and our Services (including to remember your actions and preferences), to run analytics and better understand user interaction with the Services (in our legitimate interests to administer, improve and optimize the Services). We may also permit third parties and services providers to use Cookies on our Site to better tailor the services, products and advertising on our Site and other websites.</p>
+                    <p>Most browsers automatically accept Cookies by default, but you can choose to set your browser to remove or reject Cookies through your browser controls. Please keep in mind that removing or blocking Cookies can negatively impact your user experience and may cause some of the Services, including certain features and general functionality, to work incorrectly or no longer be available. Additionally, blocking Cookies may not completely prevent how we share information with third parties such as our advertising partners.</p>
+                    <h4>How We Disclose Personal Information</h4>
+                    <p>In certain circumstances, we may disclose your personal information to third parties for contract fulfillment purposes, legitimate purposes and other reasons subject to this Privacy Policy. Such circumstances may include:</p>
+                    <ul>
+                        <li>With vendors or other third parties who perform services on our behalf (e.g., IT management, payment processing, data analytics, customer support, cloud storage, fulfillment and shipping).</li>
+                        <li>With business and marketing partners to provide services and advertise to you. Our business and marketing partners will use your information in accordance with their own privacy notices.</li>
+                        <li>When you direct, request us or otherwise consent to our disclosure of certain information to third parties, such as to ship you products or through your use of social media widgets or login integrations, with your consent.</li>
+                        <li>With our affiliates or otherwise within our corporate group, in our legitimate interests to run a successful business.</li>
+                        <li>In connection with a business transaction such as a merger or bankruptcy, to comply with any applicable legal obligations (including to respond to subpoenas, search warrants and similar requests), to enforce any applicable terms of service, and to protect or defend the Services, our rights, and the rights of our users or others.</li>
+                    </ul>
+                    <p>We disclose the following categories of personal information and sensitive personal information about users for the purposes set out above in <em>"How we Collect and Use your Personal Information"</em> and <em>"How we Disclose Personal Information"</em>:</p>
+                 <div class="policy-table-wrapper">
+                 <div class="policy-table">
+                 <h4>Category</h4>
+                 <ul>
+                    <li>Identifiers such as basic contact details and certain order and account information</li>
+                    <li>Commercial information such as order information, shopping information and customer support information</li>
+                    <li>Internet or other similar network activity, such as Usage Data</li>
+                    <li>Geolocation data such as locations determined by an IP address or other technical measures</li>
+                 </ul>
+                 </div>
+                 <div class="policy-table">
+                 <h4>Categories of Recipients</h4>
+                 <ul>
+                    <li>Vendors and third parties who perform services on our behalf (such as Internet service providers, payment processors, fulfillment partners, customer support partners and data analytics providers)</li>
+                    <li>Business and marketing partners</li>
+                    <li>Affiliates</li>
+                 </ul>
+                 </div>
+                 </div>
+                 <p>We do not use or disclose sensitive personal information without your consent or for the purposes of inferring characteristics about you.</p>
+                 <h4>Third Party Websites and Links</h4>
+                 <p>Our Site may provide links to websites or other online platforms operated by third parties. If you follow links to sites not affiliated or controlled by us, you should review their privacy and security policies and other terms and conditions. We do not guarantee and are not responsible for the privacy or security of such sites, including the accuracy, completeness, or reliability of information found on these sites. Information you provide on public or semi-public venues, including information you share on third-party social networking platforms may also be viewable by other users of the Services and/or users of those third-party platforms without limitation as to its use by us or by a third party. Our inclusion of such links does not, by itself, imply any endorsement of the content on such platforms or of their owners or operators, except as disclosed on the Services.</p>
+                 <h4>Children's Data</h4>
+                 <p>The Services are not intended to be used by children, and we do not knowingly collect any personal information about children. If you are the parent or guardian of a child who has provided us with their personal information, you may contact us using the contact details set out below to request that it be deleted.</p>
+                 <p>As of the Effective Date of this Privacy Policy, we do not have actual knowledge that we “share” or “sell” (as those terms are defined in applicable law) personal information of individuals under 16 years of age.</p>
+                 <h4>Security and Retention of Your Information</h4>
+                 <p>Please be aware that no security measures are perfect or impenetrable, and we cannot guarantee “perfect security.” In addition, any information you send to us may not be secure while in transit. We recommend that you do not use insecure channels to communicate sensitive or confidential information to us.</p>
+                 <p>How long we retain your personal information depends on different factors, such as whether we need the information to maintain your account, to provide the Services, comply with legal obligations, resolve disputes or enforce other applicable contracts and policies.</p>
+                 <h4>Your Rights</h4>
+                 <p>Depending on where you live, you may have some or all of the rights listed below in relation to your personal information. However, these rights are not absolute, may apply only in certain circumstances and, in certain cases, we may decline your request as permitted by law.</p>
+                 <ul>
+                    <li>Right to Access / Know: You may have a right to request access to personal information that we hold about you, including details relating to the ways in which we use and share your information.</li>
+                    <li>Right to Delete: You may have a right to request that we delete personal information we maintain about you.</li>
+                    <li>Right to Correct: You may have a right to request that we correct inaccurate personal information we maintain about you.</li>
+                    <li>Right of Portability: You may have a right to receive a copy of the personal information we hold about you and to request that we transfer it to a third party, in certain circumstances and with certain exceptions.</li>
+                    <li>Restriction of Processing: You may have the right to ask us to stop or restrict our processing of personal information.</li>
+                    <li>Withdrawal of Consent: Where we rely on consent to process your personal information, you may have the right to withdraw this consent.</li>
+                    <li>Appeal: You may have a right to appeal our decision if we decline to process your request. You can do so by replying directly to our denial.</li>
+                    <li>Managing Communication Preferences: We may send you promotional emails, and you may opt out of receiving these at any time by using the unsubscribe option displayed in our emails to you. If you opt out, we may still send you non-promotional emails, such as those about your account or orders that you have made.</li>
+                 </ul>
+                 <p>You may exercise any of these rights where indicated on our Site or by contacting us using the contact details provided below.</p>
+                 <p>We will not discriminate against you for exercising any of these rights. We may need to collect information from you to verify your identity, such as your email address or account information, before providing a substantive response to the request. In accordance with applicable laws, you may designate an authorized agent to make requests on your behalf to exercise your rights. Before accepting such a request from an agent, we will require that the agent provide proof you have authorized them to act on your behalf, and we may need you to verify your identity directly with us. We will respond to your request in a timely manner as required under applicable law.</p>
+                 <h4>Complaints</h4>
+                 <p>If you have complaints about how we process your personal information, please contact us using the contact details provided below. If you are not satisfied with our response to your complaint, depending on where you live you may have the right to appeal our decision by contacting us using the contact details set out below, or lodge your complaint with your local data protection authority.</p>
+                 <h4>International Users</h4>
+                 <p>Please note that we may transfer, store and process your personal information outside the country you live in. Your personal information is also processed by staff and third party service providers and partners in these countries.</p>
+                 <p>If we transfer your personal information out of Europe, we will rely on recognized transfer mechanisms like the European Commission's Standard Contractual Clauses, or any equivalent contracts issued by the relevant competent authority of the UK, as relevant, unless the data transfer is to a country that has been determined to provide an adequate level of protection.</p>
+                 <h4>Contact</h4>
+                 <p>Should you have any questions about our privacy practices or this Privacy Policy, or if you would like to exercise any of the rights available to you, please call or email us at self@skincarebyself.com or contact us at بصمة الجمال للتجارة العامة, Mansour, Baghdad, 10011, Iraq.</p>
+                 
+                </div>
+            </div>
+        </div>
+        <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script>
+        let productOldPrice = 0;
+        let productPrice = 30000;
+        let quantity = 2;
+        let shippingCost = 4000;
+        let discountValue = 0;
+        window.onload = function(){
+           const savedCart = localStorage.getItem('checkoutCart');
+           if(savedCart){
+            const cartItems = JSON.parse(savedCart);
+            if(cartItems && cartItems.length > 0){
+                let totalCartPrice = cartItems.reduce((sum, item) => sum + (item.price * item.qty), 0);
+                let totalCartQty = cartItems.reduce((sum, item) => sum + item.qty, 0);
+                let totalOldPrice = cartItems.reduce((sum, item) => {
+                    let oPrice = item.oldPrice ? parseFloat(String(item.oldPrice).replace(/[^0-9.]/g, '')) : item.price;
+                    return sum + (oPrice * item.qty);
+                }, 0);
+                productPrice = totalCartPrice;
+                productOldPrice = totalOldPrice > totalCartPrice ? totalOldPrice : 0;
+                quantity = totalCartQty;
+                document.getElementById('checkout-title').innerText = cartItems[0].title + (cartItems.length > 1 ? ` و ${cartItems.length - 1}منتجات أخرى` : '');
+                document.getElementById('checkout-size').innerText = cartItems[0].size || "عدد المنتجات";
+                if(cartItems[0].image){
+                document.getElementById('checkout-img').src = cartItems[0].image;
+            }
+            updateTotals();
+            return;
+            }
+             }
+            const saveProduct = localStorage.getItem('checkoutProduct');
+            if(saveProduct){
+                const product = JSON.parse(saveProduct);
+                let cleanPrice = 30000; 
+            if(product.price){
+                cleanPrice = parseInt(String(product.price).replace(/[^0-9]/g, '')) || 30000;
+            }
+            productPrice = cleanPrice;
+            quantity = product.quantity || 1;
+            document.getElementById('checkout-title').innerText = product.title || "Product Name";
+            document.getElementById('checkout-size').innerText = product.size || "";
+            if(product.image){
+                document.getElementById('checkout-img').src = product.image;
+            }
+            updateTotals();
+           }else{
+            updateTotals();
+           }
+            };
+        
+        function updateTotals(){
+            let subtotal = productPrice * quantity;
+            let total = subtotal - discountValue + shippingCost;
+            document.getElementById('checkout-qty-badge').innerText = quantity;
+            const priceContainer = document.getElementById('checkout-product-price');
+            if(productOldPrice > 0 && productOldPrice > subtotal){
+                priceContainer.innerHTML = `<span style="text-decoration:line-through; color:#888; font-size:13px; margin-left:8px;">IQD ${productOldPrice.toLocaleString()}</span> IQD ${subtotal.toLocaleString()}`;
+            }else{
+                priceContainer.innerHTML = "IQD " + subtotal.toLocaleString();
+            }
+            document.getElementById('subtotal-amount').innerText = "IQD" + subtotal.toLocaleString();
+            if(currentDeliveryMode === 'pickup'){
+                document.getElementById('shipping-amount').innerText = "FREE";
+            }else{
+                document.getElementById('shipping-amount').innerText = "IQD" + shippingCost.toLocaleString();
+            }
+            document.getElementById('total-amount').innerText = "IQD" + total.toLocaleString();
+        }
+        function updateShipping(cost, cityName){
+            shippingCost = cost;
+            updateTotals();
+        }
+        function applyDiscount(){
+            let code = document.getElementById('discount-input').value.trim();
+            let msg = document.getElementById('discount-msg');
+            let discountRow = document.getElementById('discount-row');
+            let discountAmtSpan = document.getElementById('discount-amount');
+            if(code === "SELF10"){
+                discountValue = (productPrice * quantity) * 0.10;
+                msg.innerText = "Discount applied successfully! (10% OFF)";
+                msg.style.color = 'green';
+                discountRow.style.display = 'flex';
+                discountAmtSpan.innerText = "-IQD" + discountValue.toLocaleString();
+                updateTotals();
+            }else if(code === "FREE"){
+                discountValue = shippingCost;
+                msg.innerText = "Free shipping applied!";
+                msg.style.color = 'green';
+                discountRow.style.display = 'flex';
+                discountAmtSpan.innerText = "-IQD" + discountValue.toLocaleString();
+                updateTotals();
+            }else{
+                msg.innerText = "Invalid discount code.";
+                msg.style.color = 'red';
+            }
+        }
+        let currentDeliveryMode = 'ship';
+        function switchDeliveryMode(mode){
+            currentDeliveryMode = mode;
+            const shipTab = document.getElementById('ship-tab');
+            const pickupTab = document.getElementById('pickup-tab');
+            const shipBox = document.getElementById('ship-content-box');
+            const pickupBox = document.getElementById('pickup-content-box');
+            if(mode === 'ship'){
+                if(shipTab) shipTab.classList.add('active-tab');
+                if(pickupTab) pickupTab.classList.remove('active-tab');
+                if(shipBox) shipBox.style.display = 'block';
+                if(pickupBox) pickupBox.style.display = 'none';
+                shippingCost = 4000;
+            }else{
+                if(pickupTab) pickupTab.classList.add('active-tab');
+                if(shipTab) shipTab.classList.remove('active-tab');
+                if(shipBox) shipBox.style.display = 'none';
+                if(pickupBox) pickupBox.style.display = 'block';
+                shippingCost = 0;
+            }
+            updateTotals();
+        }
+        function switchPaymentMethod(method){
+            const cardRadio = document.getElementById('pay-card');
+            const codRadio = document.getElementById('pay-cod');
+            const cardBlock = document.getElementById('card-block');
+            const codBlock = document.getElementById('cod-block');
+            const cardDetails = document.getElementById('card-details');
+            const codDetails = document.getElementById('cod-details');
+            const payBtn = document.getElementById('final-pay-btn');
+            if(method === 'card'){
+                cardRadio.checked = true;
+                cardBlock.classList.add('active-payment');
+                codBlock.classList.remove('active-payment');
+                cardDetails.style.display = 'block';
+                codDetails.style.display = 'none';
+                payBtn.innerText = "Pay now";
+            }else{
+                codRadio.checked = true;
+                codBlock.classList.add('active-payment');
+                cardBlock.classList.remove('active-payment');
+                cardDetails.style.display = 'none';
+                codDetails.style.display = 'block';
+                payBtn.innerText = "Complete order";
+            }
+        }
+
+         function openModal(modalId){
+            var modal = document.getElementById(modalId);
+            if(modal){
+                modal.style.setProperty('display', 'flex');
+            }
+        }
+        function closeModal(modalId){
+            var modal = document.getElementById(modalId);
+            if(modal){
+                modal.style.setProperty('display', 'none');
+            }
+        }
+        window.addEventListener('click', function(event){
+             var modals = document.querySelectorAll('policy-modal');
+             modals.forEach(function(modal){
+                if(event.target === modal){
+                    modal.style.setProperty('display', 'none');
+                }
+            });
+        });
+        function completeOrder(){
+            
+            const nameInput = document.querySelector('input[placeholder*="Name"], input[placeholder*="الاسم"]');
+            const instaInput = document.querySelector('input[placeholder*="Instagram"]');
+            const addressInput = document.querySelector('input[placeholder*="Address"], input[placeholder*="العنوان"]');
+            const cityInput = document.querySelector('input[placeholder*="City"], input[placeholder*="المدينه"]');
+            const phoneInput = document.querySelector('input[placeholder*="Phone"], input[placeholder*="رقم الهاتف"]');
+            const emailInput = document.getElementById('contact-input');
+            const userEmail = localStorage.getItem('verifiedEmail') || (emailInput ? emailInput.value.trim() : "");
+            const name = nameInput ? nameInput.value.trim() : "";
+            const instagram = instaInput ? instaInput.value.trim() : "";
+            const address = addressInput ? addressInput.value.trim() : "";
+            const city = cityInput ? cityInput.value.trim() : "";
+            const phone = phoneInput ? phoneInput.value.trim() : "";
+            const allInputs = [nameInput, instaInput, addressInput, cityInput, phoneInput, emailInput];
+            allInputs.forEach(input => {
+                if(input) input.style.border = '1px solid #ccc';
+            });
+            const isValidPhone = /^07[5789]\d{8}$/.test(phone);
+            let hasError = false;
+
+           function isValidFullName(str){
+            const validLetters = /^[\u0600-\u06FFa-zA-Z\s]+$/.test(str);
+            if(!validLetters) return false;
+            const words = str.trim().split(/\s+/);
+            if(words.length < 3) return false;
+            for(let word of words){
+                if(word.length < 2) return false;
+                const hasTuooManyRepeats = /(.)\1{2,}/.test(word);
+                if(hasTuooManyRepeats) return false;
+                if(/^[bcdfghjklmnpqrstvwxyz]{3,}$/i.test(word) || /^[منةصخخرصوخربثخح]{3,}$/.test(word)){
+                    if(word.length >= 3) return false;
+                }
+            }
+            return true;
+           }
+
+             function isValidAddress(addressStr, selectedCity){
+            if(!addressStr.includes('/')) return false;
+            const parts = addressStr.split('/');
+            const detailPart = parts.slice(1).join('/').trim().toLowerCase();
+            if(detailPart.length < 2) return false;
+            if(/(.)\1{3,}/.test(detailPart)) return false;
+             const iraqProvinces = [
+            "بغداد","الأنبار","بابل","ذي قار","ديوانيه","ديالى","دهوك","أربيل","كربلاء",
+            "كركوك","ميسان","المثنى","النجف","نينوى","صلاح الدين","السليمانيه","واسط","البصره",
+            "Baghdad","Al-Anbar","Babil","Basra","Dhi Qar","Diwanya","Diyala","Duhok","Erbil","Karbala","Kirkuk",
+            "Maysan","Muthanna","najaf","Nineveh","Salah al-Din","Sulaymaniyah","Wasit"
+           ];
+            const currentCity = selectedCity.trim().toLowerCase();
+            for(let prov of iraqProvinces){
+                if(prov !== currentCity && detailPart.includes(prov)){
+                    return false;
+                }
+            }
+            return true;
+           }
+
+           if(!address || !isValidAddress(address, city)){
+              if(addressInput) addressInput.style.border = '1px solid red';
+              hasError = true;
+            }
+           
+           if(!name || !isValidFullName(name)){
+            if(nameInput) nameInput.style.border = '1px solid red';
+              hasError = true;
+           }
+            if(!instagram){
+              if(instaInput) instaInput.style.border = '1px solid red';
+              hasError = true;
+            }
+
+            if(!city){
+              if(cityInput) cityInput.style.border = '1px solid red';
+              hasError = true;
+            }
+
+            if(!phone || !isValidPhone){
+                if(phoneInput) phoneInput.style.border = '1px solid red';
+                hasError = true;
+            }
+            if(!userEmail){
+                if(emailInput) emailInput.style.border = '1px solid red';
+                emailInput.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'center',
+                    inline: 'nearest'
+                    });
+                hasError = true;
+            }
+            allInputs.forEach(input => {
+                if(input){
+                    input.addEventListener('input', function(){
+                        this.style.border = '1px solid #ccc';
+                    });
+                }
+            });
+            if(hasError){
+                return;
+            }
+
+            const productImagge = document.getElementById('checkout-img') ? document.getElementById('checkout-img').src : "";
+            const productNameElem = document.querySelector('.product-summary h3') || document.getElementById('checkout-title');
+            const productName = productNameElem ? productNameElem.innerText.trim() : "منتج غير محدد";
+            const quantity = document.getElementById('checkout-qty-badge') ? document.getElementById('checkout-qty-badge').innerText.trim() : "1";
+            const subtotal = document.getElementById('subtotal-amount') ? document.getElementById('subtotal-amount').innerText.trim() : "IQD 0";
+            const totalAmount = document.getElementById('total-amount') ? document.getElementById('total-amount').innerText.trim() : "IQD 0";
+           
+            let deliveryStatus = "Delivery توصيل";
+            let formattedShippingCost = "IQD" + shippingCost.toLocaleString();
+            if(typeof currentDeliveryMode !== 'undefined' && currentDeliveryMode === 'pickup'){
+                deliveryStatus = "استلام من المكتب (Pickup in store)";
+                formattedShippingCost = "(IQD 0)";
+            }
+            alert("تم حجز طلبك...")
+
+            let telegramMessage = `....طلب حجز جديد \n\n\n\n`;
+            telegramMessage += `الصوره :| ${productImagge}\n\n`;
+            telegramMessage += `المنتج :| ${productName}\n\n`;
+            telegramMessage += `الكميه :| ${quantity}\n\n`;
+            telegramMessage += `السعر  :|    ${subtotal}\n\n`;
+            telegramMessage += `طريقة التوصيل :| ${deliveryStatus}\n\n`;
+            telegramMessage += `السعر التوصيل :| ${formattedShippingCost}\n\n`;
+            telegramMessage += `السعر الكلي :| ${totalAmount}\n\n`;
+            telegramMessage += `....معلومات الزبون\n\n\n\n`;
+            telegramMessage += `الاسم  :| ${name}\n\n`;
+            telegramMessage += `البريد الأكتروني  :| ${userEmail}\n\n`;
+            telegramMessage += `رقم الهاتف  :| ${phone}\n\n`;
+            telegramMessage += `المدينه  :| ${city || "غير محدد"}\n\n`;
+            telegramMessage += `العنوان  :| ${address || "غير محدد"}\n\n`;
+            telegramMessage += `أسم الأنستا  :| ${instagram || "غير محدد"}\n\n`;
+            const botToken = "8940521152:AAFoZkFW4lwsyFdkpPPKcteiMPH82xfAecE";
+            const chatId = "5360680679";
+                const textUrl = `https://api.telegram.org/bot${botToken}/sendMessage?chat_id=${chatId}&text=${encodeURIComponent(telegramMessage)}&parse_mode=Markdown`;
+                fetch(textUrl)
+                .then(response => response.json())
+                .then(data => {
+                    console.log("تم أرسال الطلب");
+                })
+                .catch(error => {
+                console.log("خطأ في الأرسال");
+            });
+            }
+        
+        const cityInput = document.querySelector('input[placeholder*="City"], input[placeholder*="المدينه"]');
+        const shippingRadios = document.querySelectorAll('input[type="radio"]');
+        if(cityInput){
+            shippingRadios.forEach(radio => {
+                radio.addEventListener('change', function() {
+                    const parentElement = this.closest('label') || this.parentElement;
+                    if(parentElement){
+                        let fullText = parentElement.innerText.trim();
+                        let provinceName = fullText.split('IQD')[0].trim();
+                        cityInput.value = provinceName;
+                    }
+                });
+            });
+            cityInput.addEventListener('input', function() {
+                const typedValue = this.value.trim().toLowerCase();
+                if(typedValue === "") return;
+                shippingRadios.forEach(radio => {
+                 const parentElement = radio.closest('label') || radio.parentElement;
+                 if(parentElement){
+                    let fullText = parentElement.innerText.trim().toLowerCase();
+                    if(fullText.includes(typedValue)){
+                        radio.checked = true;
+                    }
+                 }   
+                });
+            });
+        }
+        const phoneInput = document.querySelector('input[placeholder*="Phone"], input[placeholder*="رقم الهاتف"]');
+        if(phoneInput){
+            phoneInput.setAttribute('maxlength', '11');
+            phoneInput.addEventListener('input', function() {
+                this.value = this.value.replace(/[^0-9]/g, '');
+            });
+        }
+        const addressInputEl = document.querySelector('input[placeholder*="Address"], input[placeholder*="العنوان"]');
+        const cityInputEl = document.querySelector('input[placeholder*="City"], input[placeholder*="المدينه"]');
+        if(cityInputEl && addressInputEl){
+            function updateAddressPrefix(){
+                const cityName = cityInputEl.value.trim();
+                if(cityName !== ""){
+                    let currentAddress = addressInputEl.value;
+                    if(currentAddress.includes('/')){
+                        let parts = currentAddress.split('/');
+                        let detail = parts.slice(1).join('/');
+                        addressInputEl.value = `${cityName} / ${detail}`;
+                    }else{
+                        addressInputEl.value = `${cityName} / `;
+                    }
+                } 
+            }
+            cityInputEl.addEventListener('change', updateAddressPrefix);
+            cityInputEl.addEventListener('input', updateAddressPrefix);
+            const shippingRadiosEl = document.querySelectorAll('input[type="radio"]');
+            shippingRadiosEl.forEach(radio => {
+                radio.addEventListener('change', function() {
+                    setTimeout(updateAddressPrefix, 50);
+                });
+            });
+        }
+
+
+        let generateCode = "";
+        function handleEmailInput(){
+            const emailVal = document.getElementById('contact-input').value.trim();
+            const btn = document.getElementById('submitBtn');
+            if(emailVal.length > 0){
+                if(btn) btn.style.display = 'block';
+            }else{
+                if(btn) btn.style.display = 'none';
+            }
+        }
+        async function handleEmailSubmit(e){
+            if(e) e.preventDefault();
+            const email = document.getElementById('contact-input').value.trim();
+            const btn = document.getElementById('submitBtn');
+            if(!email.endsWith('@gmail.com')){
+                alert('البريد الأكتروني غير صحيح');
+                return;
+            }
+            if(btn) btn.innerHTML = `<div class="spinner"></div>`
+            generatedCode = Math.floor(100000 + Math.random() * 900000).toString();
+            emailjs.send('service_mpugze6', 'template_aena759', {
+            to_email: email,
+            otp_code: generatedCode
+            }, 'qAJ0ltuE1Q5J-0KNH')
+            .then(() => {
+            document.getElementById('emailStep').style.display = "none";
+            document.getElementById('otpStep').style.display = "block";
+            document.getElementById('displayEmail').innerText = email;
+            })
+            .catch((error) => {
+              console.log(error);
+              alert("حدث خطأ في أرسال البريد الأكتروني, يرجى المحاوله لاحقأ.");
+              btn.innerHTML = "&rarr;"
+            });
+        }
+        function moveOtpFocus(element){
+            const boxes = Array.from(document.querySelectorAll('.otp-box'));
+            const container = document.getElementById('otpContainer');
+            const errorText = document.getElementById('otpErrorText');
+            const currentIndex = boxes.indexOf(element);
+            boxes.forEach(box => box.classList.remove('invalid'));
+            errorText.style.display = 'none';
+            if(element.value.length === 1 && currentIndex < boxes.length - 1){
+                boxes[currentIndex + 1].focus();
+            }
+            let enteredCode = boxes.map(b => b.value).join('');
+            if(enteredCode.length === 6){
+              if(enteredCode === generatedCode){
+                alert("تم التحقيق من بريدك");
+                const userEmail = document.getElementById('contact-input').value.trim();
+                applyVerifiedState(userEmail);
+                document.getElementById('otpStep').style.display = 'none';
+                document.getElementById('emailStep').style.display = 'block';
+                document.getElementById('contact-input').setAttribute('readonly', true);
+                const btn = document.getElementById('submitBtn');
+                if(btn) btn.style.display = 'none';
+              }else{
+                boxes.forEach(box => box.classList.add('invalid'));
+                errorText.style.display = 'block';
+                container.classList.add('shake');
+                setTimeout(() => {
+                    container.classList.remove('shake');
+                }, 400)
+              }
+            }
+        }
+        function handleOtpKeyDown(e, element){
+            const boxes = Array.from(document.querySelectorAll('.otp-box'));
+            const currentIndex = boxes.indexOf(element);
+            if(e.key === 'Backspace' && element.value === '' && currentIndex > 0){
+            boxes[currentIndex -1].focus();
+          }
+        }
+        window.addEventListener('DOMContentLoaded', () => {
+            const savedEmail = localStorage.getItem('verifiedEmail');
+            if(savedEmail){
+                const inputField = document.getElementById('contact-input');
+                inputField.value = savedEmail;
+                inputField.setAttribute('readonly', true);
+                document.getElementById('submitBtn').style.display = 'none';
+                document.getElementById('menuDots').style.display = 'block';
+            }
+        });
+        function applyVerifiedState(email){
+            localStorage.setItem('verifiedEmail', email);
+            const inputField = document.getElementById('contact-input');
+            inputField.value = email;
+            inputField.setAttribute('readonly', true);
+            document.getElementById('submitBtn').style.display = 'none';
+            document.getElementById('menuDots').style.display = 'block';
+            document.getElementById('otpStep').style.display = 'none';
+            document.getElementById('emailStep').style.display = 'block';
+        }
+        function toggleLogoutMenu(){
+            const dropdown = document.getElementById('logoutDropdown');
+            if(dropdown.style.display === 'block'){
+                dropdown.style.display = 'none';
+            }else{
+                dropdown.style.display = 'block';
+            }
+        }
+        function logoutEmail(){
+            document.getElementById('menuDots').style.display = 'none';
+            document.getElementById('logoutDropdown').style.display = 'none';
+            const btn = document.getElementById('submitBtn');
+            if(btn){
+                btn.style.display = 'block';
+                btn.innerHTML = `<div class="spinner"></div>`;
+            }
+            setTimeout(() => {
+                localStorage.removeItem('verifiedEmail');
+                const inputField = document.getElementById('contact-input');
+                inputField.value = '';
+                inputField.removeAttribute('readonly');
+                if(btn){
+                    btn.style.display = 'none';
+                    btn.innerHTML = `Sand`;
+                }
+            }, 600);
+        }
+
+
+
+
+    
+    
+        
+          
+       
+              
+    </script>
+</body>
+</html>
